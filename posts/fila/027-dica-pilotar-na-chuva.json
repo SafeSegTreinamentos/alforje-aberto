@@ -1,0 +1,39 @@
+{
+  "id": "027-dica-pilotar-na-chuva",
+  "titulo": "Chuva na estrada",
+  "local": "Dica de viagem",
+  "slides": [
+    {
+      "foto": "rain on road",
+      "titulo": "Fechou o tempo",
+      "texto": "Céu escuro lá na frente, cheiro de terra molhada no ar. Em viagem longa, a chuva sempre aparece. O segredo é estar pronto antes da primeira gota."
+    },
+    {
+      "foto": "rain clothing",
+      "titulo": "1. Capa antes",
+      "texto": "Para e veste a capa quando o céu fechar, não quando começar a cair. Molhado na estrada vira frio, e frio cansa e tira a atenção."
+    },
+    {
+      "foto": "wet road",
+      "titulo": "2. Primeiros minutos",
+      "texto": "A primeira chuva levanta óleo e poeira do asfalto: é o momento mais liso. Faixa pintada e tampa de bueiro também viram sabão.",
+      "moto": true
+    },
+    {
+      "foto": "motorcycle in rain",
+      "titulo": "3. Tudo suave",
+      "texto": "Freio, acelerador e inclinação com delicadeza. Dobra a distância do carro da frente e usa as marcas dos pneus dele, onde a água é menor."
+    },
+    {
+      "foto": "fog road",
+      "titulo": "4. Seja visto",
+      "texto": "Farol aceso, roupa com faixa refletiva e viseira desembaçada. Se a visibilidade sumir, posto de gasolina e um café até passar."
+    }
+  ],
+  "fechamento": {
+    "titulo": "5. Respeita o limite",
+    "texto": "Chuva forte demais? Parar também é pilotar bem. A estrada espera."
+  },
+  "legenda": "A chuva não estraga a viagem. Ela só pede mais calma. 🌧️\n\nCedo ou tarde, ela pega a gente no meio da estrada. Com a capa no lugar certo e mão leve nos comandos, dá pra seguir tranquilo e ainda curtir o cheiro de terra molhada.\n\n🧥 Capa sempre por cima no alforje, fácil de pegar\n🛑 Faixa pintada, bueiro e trilho: evita frear ou inclinar em cima\n☕ Tempo fechou demais? Parada pro café até clarear\n\nQual foi a maior chuva que tu já pegou na estrada? 👇",
+  "hashtags": "#dicasdeviagem #chuvanamoto #viagemdemoto #mototurismo #motociclismo #segurancanamoto #pilotagem #motoviagem #alforjeaberto"
+}

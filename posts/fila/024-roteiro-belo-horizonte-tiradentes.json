@@ -1,0 +1,39 @@
+{
+  "id": "024-roteiro-belo-horizonte-tiradentes",
+  "titulo": "Belo Horizonte a Tiradentes",
+  "local": "Minas Gerais, Brasil",
+  "slides": [
+    {
+      "foto": "Ouro Preto",
+      "titulo": "Estrada Real",
+      "texto": "Um roteiro mineiro pra fazer sem pressa: sair de BH, rodar pelas cidades do ouro e terminar em Tiradentes, entre igreja barroca e pão de queijo."
+    },
+    {
+      "foto": "Ouro Preto ladeiras",
+      "titulo": "Parada 1: Ouro Preto",
+      "texto": "Pouco mais de 100 km de BH. Ladeira de pedra, casario colonial, igreja em cada morro. Moto estacionada e o resto a pé, que é íngreme."
+    },
+    {
+      "foto": "Estrada Real Minas Gerais",
+      "titulo": "Montanhas de Minas",
+      "texto": "Entre uma cidade e outra, a estrada sobe e desce pelas serras, com curral, fazenda e café passado na hora no meio do caminho.",
+      "moto": true
+    },
+    {
+      "foto": "Congonhas Profetas",
+      "titulo": "Parada 2: Congonhas",
+      "texto": "No adro do santuário, os Profetas de pedra-sabão de Aleijadinho. Vale tirar o capacete e ficar um tempo ali olhando."
+    },
+    {
+      "foto": "Tiradentes Minas Gerais",
+      "titulo": "Chegada: Tiradentes",
+      "texto": "Com a Serra de São José ao fundo, ruas de pedra e fogão a lenha. É aqui que a gente desliga a moto e esquece do relógio."
+    }
+  ],
+  "fechamento": {
+    "titulo": "Uai, bora?",
+    "texto": "Salva o roteiro e chama o parceiro pra dividir o feijão tropeiro."
+  },
+  "legenda": "Minas não se atravessa: se saboreia. 🧀\n\nSaindo de Belo Horizonte, a gente passa por Ouro Preto e Congonhas antes de chegar em Tiradentes. É um roteiro de ouro, barroco e montanha, com comida boa em todas as paradas.\n\n🛣️ BH → Ouro Preto → Congonhas → São João del-Rei → Tiradentes\n🗓️ Dá pra fazer em 3 ou 4 dias sem correria\n⚠️ Calçamento de pedra nas cidades históricas: devagar e com atenção\n\nQual parada tu faria primeiro nesse roteiro? 👇",
+  "hashtags": "#tiradentes #ouropreto #congonhas #estradareal #minasgerais #roteirodemoto #viagemdemoto #mototurismo #alforjeaberto"
+}

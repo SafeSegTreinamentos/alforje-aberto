@@ -1,0 +1,39 @@
+{
+  "id": "023-estrada-paraty-cunha",
+  "titulo": "Estrada Paraty-Cunha",
+  "local": "Rio de Janeiro e São Paulo, Brasil",
+  "slides": [
+    {
+      "foto": "Estrada Paraty-Cunha",
+      "titulo": "Do mar à serra",
+      "texto": "Sai do calçamento de pedra de Paraty com cheiro de maresia e, poucos quilômetros depois, a Serra do Mar começa a puxar a moto pra cima."
+    },
+    {
+      "foto": "Serra da Bocaina",
+      "titulo": "Mata por todo lado",
+      "texto": "A estrada corta a Serra da Bocaina no meio da Mata Atlântica. Úmido, verde, cheiro de folha molhada e cachoeira escondida em cada curva."
+    },
+    {
+      "foto": "Serra do Mar Paraty",
+      "titulo": "Subida de respeito",
+      "texto": "Rampa forte e curva fechada: primeira e segunda marcha, olho na tangência e calma. Na descida, freio motor é o melhor amigo.",
+      "moto": true
+    },
+    {
+      "foto": "Cunha São Paulo",
+      "titulo": "Lá em cima, Cunha",
+      "texto": "No alto, o clima muda. Cunha recebe a gente com ar fresco, morros de pasto e fumaça saindo das chaminés no fim da tarde."
+    },
+    {
+      "foto": "Lavandário Cunha",
+      "titulo": "Lavanda e cerâmica",
+      "texto": "Campos de lavanda pintando o morro de roxo e ateliês de cerâmica com fornos a lenha. Parada obrigatória antes de voltar pro mar."
+    }
+  ],
+  "fechamento": {
+    "titulo": "Mar de manhã, serra à tarde",
+    "texto": "Salva pra tua próxima escapada pelo litoral."
+  },
+  "legenda": "De manhã, pé na areia. À tarde, casaco na serra. 🌿\n\nA estrada que liga Paraty a Cunha atravessa a Serra da Bocaina e troca o calor do litoral pelo frescor da montanha em pouco tempo. Curta, íngreme e linda do começo ao fim.\n\n📍 Divisa RJ/SP, pelo Parque Nacional da Serra da Bocaina\n🌧️ Mata Atlântica = chuva e neblina frequentes: pneu bom e farol aceso\n⛰️ Trecho de serra bem íngreme: subida em marcha baixa\n\nTu é mais time litoral ou time serra? 👇",
+  "hashtags": "#paraty #cunha #serradabocaina #serradomar #estradasdobrasil #viagemdemoto #mototurismo #motociclismo #alforjeaberto"
+}
