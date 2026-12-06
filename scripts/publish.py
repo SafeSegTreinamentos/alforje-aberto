@@ -20,7 +20,7 @@ from io import BytesIO
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 FILA = ROOT / "posts" / "fila"
@@ -32,24 +32,40 @@ GRAPH = "https://graph.facebook.com/v27.0"
 UA = {"User-Agent": "AlforjeAbertoBot/1.0 (https://github.com/SafeSegTreinamentos/alforje-aberto)"}
 
 W, H = 1080, 1350
-ASFALTO = (28, 26, 23)
-COURO = (139, 90, 51)
-AMBAR = (232, 163, 61)
-CREME = (242, 230, 208)
+BRANCO = (255, 255, 255)
+
+# Paletas vibrantes: cada post usa uma, em rodízio pelo número do post.
+TEMAS = [
+    {"nome": "por-do-sol", "cor": (255, 88, 30), "pop": (230, 36, 90), "sol": (255, 204, 0), "noite": (44, 16, 30), "fundo": ((255, 146, 28), (214, 34, 84))},
+    {"nome": "litoral", "cor": (0, 168, 160), "pop": (255, 94, 98), "sol": (255, 212, 0), "noite": (6, 38, 58), "fundo": ((0, 196, 172), (0, 104, 196))},
+    {"nome": "pista", "cor": (232, 36, 46), "pop": (255, 120, 0), "sol": (255, 212, 0), "noite": (30, 18, 24), "fundo": ((240, 60, 40), (128, 16, 64))},
+    {"nome": "serra", "cor": (36, 160, 84), "pop": (255, 140, 0), "sol": (255, 214, 0), "noite": (14, 40, 30), "fundo": ((70, 196, 90), (0, 116, 112))},
+]
+
+
+def tema_do_post(post_id):
+    m = re.match(r"(\d+)", post_id or "")
+    n = int(m.group(1)) if m else sum(map(ord, post_id or ""))
+    return TEMAS[n % len(TEMAS)]
+
 
 # ---------------------------------------------------------------- fontes
+FONTES = {
+    "titulo": "Poppins-ExtraBold.ttf",
+    "forte": "Poppins-Bold.ttf",
+    "semi": "Poppins-SemiBold.ttf",
+    "texto": "Poppins-Medium.ttf",
+}
+
+
 def garantir_fontes():
-    for n in ("Oswald-Bold.ttf", "Oswald-Medium.ttf", "Inter-Regular.ttf"):
+    for n in FONTES.values():
         if not (FONTS / n).exists():
             sys.exit(f"Fonte ausente: fonts/{n}")
 
 
-def fonte(nome, tamanho, peso=None):
-    if nome.startswith("Oswald"):
-        arq = "Oswald-Bold.ttf" if (peso or 500) >= 650 else "Oswald-Medium.ttf"
-    else:
-        arq = "Inter-Regular.ttf"
-    return ImageFont.truetype(str(FONTS / arq), tamanho)
+def fonte(tipo, tamanho):
+    return ImageFont.truetype(str(FONTS / FONTES[tipo]), tamanho)
 
 
 # ---------------------------------------------------------------- fotos
@@ -143,98 +159,259 @@ def quebrar(draw, texto, f, largura):
     return linhas
 
 
-def degrade(img, inicio=0.38):
+def realcar(img):
+    """Deixa a foto mais viva: cor, contraste e nitidez."""
+    img = ImageEnhance.Color(img).enhance(1.32)
+    img = ImageEnhance.Contrast(img).enhance(1.08)
+    img = ImageEnhance.Brightness(img).enhance(1.04)
+    return img.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=3))
+
+
+def degrade_vertical(cor, alturas, alfas):
+    """Camada RGBA com um degradê da cor nas faixas pedidas."""
+    camada = Image.new("RGBA", (W, H), cor + (0,))
+    mascara = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(mascara)
+    (y0, y1), (a0, a1) = alturas, alfas
+    for y in range(y0, y1):
+        t = (y - y0) / max(1, y1 - y0)
+        d.line([(0, y), (W, y)], fill=int(a0 + (a1 - a0) * t ** 1.4))
+    if y1 < H:
+        d.rectangle([0, y1, W, H], fill=a1)
+    camada.putalpha(mascara)
+    return camada
+
+
+def fundo_gradiente(c1, c2):
+    """Degradê diagonal entre duas cores."""
+    pw, ph = 54, 68
+    g = Image.new("L", (pw, ph))
+    g.putdata([int(255 * (0.55 * x / (pw - 1) + 0.45 * y / (ph - 1))) for y in range(ph) for x in range(pw)])
+    g = g.resize((W, H), Image.BICUBIC)
+    return Image.composite(Image.new("RGB", (W, H), c2), Image.new("RGB", (W, H), c1), g)
+
+
+def sombra(img, caixa, raio, deslocamento=10, desfoque=18, alfa=110):
     camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(camada)
-    y0 = int(H * inicio)
-    for y in range(y0, H):
-        a = int(235 * ((y - y0) / (H - y0)) ** 0.9)
-        d.line([(0, y), (W, y)], fill=ASFALTO + (a,))
-    topo = 170
-    for y in range(topo):
-        a = int(120 * (1 - y / topo))
-        d.line([(0, y), (W, y)], fill=ASFALTO + (a,))
-    return Image.alpha_composite(img.convert("RGBA"), camada)
+    x0, y0, x1, y1 = caixa
+    ImageDraw.Draw(camada).rounded_rectangle(
+        [x0, y0 + deslocamento, x1, y1 + deslocamento], radius=raio, fill=(0, 0, 0, alfa))
+    return Image.alpha_composite(img, camada.filter(ImageFilter.GaussianBlur(desfoque)))
 
 
-def cabecalho(d, n, total):
-    f = fonte("Oswald.ttf", 30, 600)
-    t = f"{n}/{total}"
-    xt = W - 60 - d.textlength(t, font=f)
-    for dx, dy in ((2, 2), (0, 2), (2, 0), (-1, 1)):
-        d.text((60 + dx, 52 + dy), "ALFORJE ABERTO", font=f, fill=(0, 0, 0))
-        d.text((xt + dx, 52 + dy), t, font=f, fill=(0, 0, 0))
-    d.text((60, 52), "ALFORJE ABERTO", font=f, fill=AMBAR)
-    d.text((xt, 52), t, font=f, fill=CREME)
+def logo_redondo(tamanho, borda=0, cor_borda=BRANCO):
+    arq = ROOT / "assets" / "logo.jpg"
+    if not arq.exists():
+        return None
+    total = tamanho + 2 * borda
+    lg = Image.open(arq).convert("RGB").resize((tamanho, tamanho), Image.LANCZOS)
+    out = Image.new("RGBA", (total, total), (0, 0, 0, 0))
+    d = ImageDraw.Draw(out)
+    if borda:
+        d.ellipse([0, 0, total - 1, total - 1], fill=cor_borda + (255,))
+    mask = Image.new("L", (tamanho, tamanho), 0)
+    ImageDraw.Draw(mask).ellipse([0, 0, tamanho - 1, tamanho - 1], fill=255)
+    out.paste(lg, (borda, borda), mask)
+    return out
 
 
-def slide_foto(foto, titulo, texto, n, total, capa=False, local=None):
-    img = degrade(cobrir(foto), 0.30 if capa else 0.42)
+def cabecalho(img, n, total, tema):
+    """Selo do perfil à esquerda e barrinhas de progresso à direita (estilo stories)."""
     d = ImageDraw.Draw(img)
-    cabecalho(d, n, total)
-    ft = fonte("Oswald.ttf", 112 if capa else 76, 700)
-    fx = fonte("Inter.ttf", 38 if capa else 36, 450)
-    largura = W - 120
-    l_tit = quebrar(d, titulo.upper(), ft, largura)
-    l_txt = quebrar(d, texto, fx, largura) if texto else []
-    alt_tit = len(l_tit) * int(ft.size * 1.08)
-    alt_txt = len(l_txt) * int(fx.size * 1.42)
-    y = H - 90 - alt_txt - (30 if l_txt else 0) - alt_tit - (70 if local else 0)
+    f = fonte("forte", 26)
+    texto = "ALFORJE ABERTO"
+    lt = d.textlength(texto, font=f)
+    x0, y0, alt = 48, 46, 60
+    caixa = [x0, y0, x0 + 64 + lt + 26, y0 + alt]
+    img = sombra(img, caixa, alt // 2, 4, 10, 70)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle(caixa, radius=alt // 2, fill=BRANCO + (245,))
+    lg = logo_redondo(48)
+    if lg:
+        img.alpha_composite(lg, (x0 + 6, y0 + 6))
+    else:
+        d.ellipse([x0 + 8, y0 + 8, x0 + 52, y0 + 52], fill=tema["cor"])
+    d.text((x0 + 64, y0 + alt / 2), texto, font=f, fill=tema["noite"], anchor="lm")
+    # progresso
+    seg, esp = 34, 8
+    xf = W - 48
+    xi = xf - total * seg - (total - 1) * esp
+    yb = y0 + alt / 2
+    for i in range(total):
+        xa = xi + i * (seg + esp)
+        cor = BRANCO + (255,) if i < n - 1 else BRANCO + (95,)
+        if i == n - 1:
+            cor = tema["sol"] + (255,)
+        d.rounded_rectangle([xa, yb - 5, xa + seg, yb + 5], radius=5, fill=cor)
+    return img
+
+
+def etiquetas_titulo(linhas, f, cor_fundo, cor_texto, angulo=2.2):
+    """Cada linha do título vira uma 'fita adesiva' colorida, levemente inclinada."""
+    pad_x, pad_y, entre = 26, 10, 10
+    medidor = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    alt_linha = f.getbbox("ÁGjy")[3] - f.getbbox("ÁGjy")[1]
+    larg = max(medidor.textlength(l, font=f) for l in linhas) + 2 * pad_x
+    altura = len(linhas) * (alt_linha + 2 * pad_y + entre)
+    camada = Image.new("RGBA", (int(larg) + 40, int(altura) + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(camada)
+    y = 20
+    for l in linhas:
+        lw = d.textlength(l, font=f) + 2 * pad_x
+        d.rounded_rectangle([20, y, 20 + lw, y + alt_linha + 2 * pad_y], radius=16, fill=cor_fundo + (255,))
+        d.text((20 + pad_x, y + pad_y + alt_linha / 2), l, font=f, fill=cor_texto, anchor="lm")
+        y += alt_linha + 2 * pad_y + entre
+    sombra_c = Image.new("RGBA", camada.size, (0, 0, 0, 0))
+    sombra_c.putalpha(camada.getchannel("A").point(lambda a: int(a * 0.35)))
+    sombra_c = sombra_c.filter(ImageFilter.GaussianBlur(10))
+    final = Image.new("RGBA", (camada.width + 12, camada.height + 12), (0, 0, 0, 0))
+    final.alpha_composite(sombra_c, (8, 10))
+    final.alpha_composite(camada, (0, 0))
+    return final.rotate(angulo, resample=Image.BICUBIC, expand=True)
+
+
+def pilula(d, xy, texto, f, fundo, cor_texto, pad=(24, 12), icone_pin=False):
+    x, y = xy
+    lt = d.textlength(texto, font=f)
+    alt = f.size + 2 * pad[1]
+    extra = 34 if icone_pin else 0
+    d.rounded_rectangle([x, y, x + lt + 2 * pad[0] + extra, y + alt], radius=alt // 2, fill=fundo)
+    if icone_pin:
+        cx, cy = x + pad[0] + 10, y + alt / 2 - 4
+        d.ellipse([cx - 11, cy - 11, cx + 11, cy + 11], fill=cor_texto)
+        d.polygon([(cx - 9, cy + 5), (cx + 9, cy + 5), (cx, cy + 20)], fill=cor_texto)
+        d.ellipse([cx - 4, cy - 4, cx + 4, cy + 4], fill=fundo)
+    d.text((x + pad[0] + extra, y + alt / 2), texto, font=f, fill=cor_texto, anchor="lm")
+    return x + lt + 2 * pad[0] + extra, y + alt
+
+
+def slide_foto(foto, titulo, texto, n, total, tema, capa=False, local=None):
+    img = realcar(cobrir(foto)).convert("RGBA")
+    img = Image.alpha_composite(img, degrade_vertical((0, 0, 0), (0, 170), (95, 0)))
+    img = Image.alpha_composite(img, degrade_vertical(tema["noite"], (int(H * (0.50 if capa else 0.58)), H), (0, 150)))
+    img = cabecalho(img, n, total, tema)
+    d = ImageDraw.Draw(img)
+
+    margem = 52
+    ft = fonte("titulo", 92 if capa else 66)
+    fx = fonte("texto", 35 if capa else 33)
+    l_tit = quebrar(d, titulo.upper(), ft, W - 2 * margem - 90)
+    # cartão branco com o texto
+    pad = 38
+    l_txt = quebrar(d, texto, fx, W - 2 * margem - 2 * pad) if texto else []
+    passo = int(fx.size * 1.45)
+    alt_cartao = (len(l_txt) * passo + 2 * pad - 8) if l_txt else 0
+    y_cartao = H - margem - alt_cartao
+    if l_txt:
+        caixa = [margem, y_cartao, W - margem, H - margem]
+        img = sombra(img, caixa, 34)
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle(caixa, radius=34, fill=BRANCO + (248,))
+        d.rounded_rectangle([margem, y_cartao, margem + 22, H - margem], radius=11, fill=(38, 38, 44))
+        for yy in range(int(y_cartao) + 16, H - margem - 24, 40):
+            d.rounded_rectangle([margem + 8, yy, margem + 14, yy + 22], radius=3, fill=tema["sol"])
+        y = y_cartao + pad
+        for l in l_txt:
+            d.text((margem + pad + 6, y), l, font=fx, fill=tema["noite"])
+            y += passo
+    # título em etiquetas, sobrepondo a borda do cartão
+    cor_fita = tema["cor"]
+    etq = etiquetas_titulo(l_tit, ft, cor_fita, BRANCO, angulo=2.2 if capa else 1.6)
+    y_tit = (y_cartao if l_txt else H - margem) - etq.height + 34
+    img.alpha_composite(etq, (margem - 26, y_tit))
+    d = ImageDraw.Draw(img)
     if local:
-        fl = fonte("Oswald.ttf", 36, 500)
-        d.rectangle([60, y + 8, 66, y + 46], fill=AMBAR)
-        d.text((84, y + 2), local.upper(), font=fl, fill=AMBAR)
-        y += 70
-    for l in l_tit:
-        d.text((60, y), l, font=ft, fill=CREME)
-        y += int(ft.size * 1.08)
-    y += 30
-    for l in l_txt:
-        d.text((60, y), l, font=fx, fill=(235, 228, 214))
-        y += int(fx.size * 1.42)
+        fl = fonte("forte", 30)
+        pilula(d, (margem, y_tit - 64), local.upper(), fl, tema["sol"], tema["noite"], pad=(22, 10), icone_pin=True)
+    if capa:
+        fa = fonte("forte", 26)
+        rot = "ARRASTA"
+        lt = d.textlength(rot, font=fa) + 40
+        x0 = W - margem - lt - 48
+        x1, y1 = pilula(d, (x0, y_tit - 64), rot + "      ", fa, BRANCO, tema["noite"], pad=(24, 12))
+        ym, xs = (y_tit - 64 + y1) / 2, x1 - 58
+        d.line([(xs, ym), (xs + 30, ym)], fill=tema["cor"], width=6)
+        d.polygon([(xs + 22, ym - 12), (xs + 38, ym), (xs + 22, ym + 12)], fill=tema["cor"])
     return img.convert("RGB")
 
 
-def slide_final(titulo, texto, n, total):
-    img = Image.new("RGB", (W, H), ASFALTO)
+def estrada(img, tema):
+    """Estrada sinuosa saindo do pé do slide rumo ao logo, com faixa amarela tracejada."""
+    import math
+    camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(camada)
+    passos, topo = 80, 960
+    esq, dir_, centro = [], [], []
+    for i in range(passos + 1):
+        t = i / passos
+        y = H + 40 - t * (H + 40 - topo)
+        x = W / 2 + 120 * math.sin(t * 3.4) * (1 - t) ** 0.6
+        meia = 620 * (1 - t) ** 1.1 + 30
+        esq.append((x - meia, y)); dir_.append((x + meia, y)); centro.append((x, y, meia, t))
+    d.polygon(esq + dir_[::-1], fill=(34, 34, 40, 236))
+    for borda in (esq, dir_):
+        d.line(borda, fill=BRANCO + (200,), width=7, joint="curve")
+    for i in range(0, passos - 2, 4):
+        x0, y0, m0, t0 = centro[i]
+        x1, y1, _, _ = centro[i + 2]
+        d.line([(x0, y0), (x1, y1)], fill=tema["sol"] + (255,), width=max(3, int(16 * (1 - t0))))
+    return Image.alpha_composite(img, camada)
+
+
+def slide_final(titulo, texto, n, total, tema, semente=0):
+    img = fundo_gradiente(*tema["fundo"]).convert("RGBA")
+    deco = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(deco)
+    dd.ellipse([-260, -200, 420, 480], fill=BRANCO + (30,))
+    dd.ellipse([700, 900, 1400, 1600], fill=BRANCO + (40,))
+    dd.ellipse([760, -120, 1180, 300], fill=BRANCO + (28,))
+    img = Image.alpha_composite(img, deco)
+    # raios de sol atrás do logo
+    raios = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(raios)
+    import math
+    cx, cy = W // 2, 400
+    for i in range(24):
+        a0 = math.radians(i * 15)
+        a1 = math.radians(i * 15 + 6)
+        dr.polygon([(cx, cy), (cx + 900 * math.cos(a0), cy + 900 * math.sin(a0)),
+                    (cx + 900 * math.cos(a1), cy + 900 * math.sin(a1))], fill=BRANCO + (18,))
+    img = Image.alpha_composite(img, raios)
+    img = estrada(img, tema)
+    img = cabecalho(img, n, total, tema)
     d = ImageDraw.Draw(img)
-    cabecalho(d, n, total)
-    logo = ROOT / "assets" / "logo.jpg"
-    if logo.exists():
-        lg = Image.open(logo).convert("RGB").resize((520, 520), Image.LANCZOS)
-        mask = Image.new("L", lg.size, 0)
-        ImageDraw.Draw(mask).ellipse([0, 0, 519, 519], fill=255)
-        img.paste(lg, ((W - 520) // 2, 120), mask)
-        return _texto_final(img, d, titulo, texto)
-    # alforje estilizado
-    cx, cy = W // 2, 430
-    d.ellipse([cx - 46, cy - 250, cx + 46, cy - 158], fill=AMBAR)
-    d.polygon([(cx - 140, cy - 40), (cx + 140, cy - 40), (cx + 120, cy - 120), (cx - 120, cy - 120)], fill=(110, 69, 39))
-    d.polygon([(cx - 84, cy - 30), (cx + 84, cy - 30), (cx + 8, cy - 140), (cx - 8, cy - 140)], fill=(58, 54, 50))
-    for yy in range(cy - 125, cy - 35, 22):
-        d.line([(cx, yy), (cx, yy + 11)], fill=AMBAR, width=5)
-    d.rounded_rectangle([cx - 150, cy - 50, cx + 150, cy + 130], radius=36, fill=COURO, outline=(74, 45, 23), width=7)
-    for bx in (cx - 82, cx + 56):
-        d.rectangle([bx, cy - 50, bx + 26, cy + 90], fill=(92, 58, 31))
-        d.rounded_rectangle([bx - 6, cy + 20, bx + 32, cy + 52], radius=4, outline=AMBAR, width=6)
-    return _texto_final(img, d, titulo, texto)
-
-
-def _texto_final(img, d, titulo, texto):
-    ft = fonte("Oswald.ttf", 78, 700)
-    fx = fonte("Inter.ttf", 38, 450)
-    y = 700
-    for l in quebrar(d, titulo.upper(), ft, W - 160):
-        d.text(((W - d.textlength(l, font=ft)) / 2, y), l, font=ft, fill=CREME)
-        y += int(ft.size * 1.1)
-    y += 30
+    lg = logo_redondo(400, borda=14, cor_borda=BRANCO)
+    if lg:
+        img = sombra(img, [cx - 214, cy - 214, cx + 214, cy + 214], 214, 14, 24, 90)
+        img.alpha_composite(lg, (cx - lg.width // 2, cy - lg.height // 2))
+        d = ImageDraw.Draw(img)
+    # título e texto
+    ft = fonte("titulo", 84)
+    fx = fonte("texto", 36)
+    y = 650
+    for l in quebrar(d, titulo.upper(), ft, W - 140):
+        d.text((W / 2 + 5, y + 6), l, font=ft, fill=(0, 0, 0), anchor="mt")
+        d.text((W / 2, y), l, font=ft, fill=BRANCO, anchor="mt")
+        y += int(ft.size * 1.12)
+    y += 22
     for l in quebrar(d, texto, fx, W - 200):
-        d.text(((W - d.textlength(l, font=fx)) / 2, y), l, font=fx, fill=(220, 210, 192))
+        d.text((W / 2 + 2, y + 3), l, font=fx, fill=(0, 0, 0), anchor="mt")
+        d.text((W / 2, y), l, font=fx, fill=BRANCO, anchor="mt")
         y += int(fx.size * 1.45)
-    fs = fonte("Oswald.ttf", 34, 500)
-    rod = "SIGA @ALFORJEABERTO  ·  DESTINOS DE MOTO"
-    d.text(((W - d.textlength(rod, font=fs)) / 2, H - 120), rod, font=fs, fill=AMBAR)
-    return img
+    # chamadas
+    fb = fonte("forte", 30)
+    botoes = ["SALVA PRO ROLÊ", "MARCA TEU PARCEIRO"]
+    larguras = [d.textlength(b, font=fb) + 56 for b in botoes]
+    x = (W - sum(larguras) - 20) / 2
+    yb = max(y + 40, 1070)
+    for b, lw in zip(botoes, larguras):
+        pilula(d, (x, yb), b, fb, BRANCO, tema["noite"], pad=(28, 14))
+        x += lw + 20
+    fs = fonte("titulo", 40)
+    rod = "SEGUE @ALFORJEABERTO"
+    lt = d.textlength(rod, font=fs)
+    pilula(d, ((W - lt - 64) / 2, yb + 96), rod, fs, tema["sol"], tema["noite"], pad=(32, 14))
+    return img.convert("RGB")
 
 
 # ---------------------------------------------------------------- git
@@ -319,6 +496,7 @@ def main():
     garantir_fontes()
     pasta = MEDIA / post["id"]
     pasta.mkdir(parents=True, exist_ok=True)
+    tema = tema_do_post(post["id"])
     usadas, creditos, foto_capa = set(), [], None
     slides = post["slides"]
     total = len(slides) + 1
@@ -343,10 +521,10 @@ def main():
         foto_capa = foto_capa or foto
         if cred and cred not in creditos:
             creditos.append(cred)
-        img = slide_foto(foto, s["titulo"], s.get("texto", ""), i, total, capa=(i == 1), local=post.get("local") if i == 1 else None)
+        img = slide_foto(foto, s["titulo"], s.get("texto", ""), i, total, tema, capa=(i == 1), local=post.get("local") if i == 1 else None)
         img.save(pasta / f"{i:02d}.jpg", "JPEG", quality=90)
     fim = post["fechamento"]
-    slide_final(fim["titulo"], fim["texto"], total, total).save(pasta / f"{total:02d}.jpg", "JPEG", quality=90)
+    slide_final(fim["titulo"], fim["texto"], total, total, tema, semente=post["id"]).save(pasta / f"{total:02d}.jpg", "JPEG", quality=90)
 
     legenda = post["legenda"].strip()
     if creditos:

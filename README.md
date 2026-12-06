@@ -21,4 +21,6 @@ Perfil de Instagram **@alforjeaberto**: destinos pra conhecer de moto, no Brasil
 
 Aba **Actions → Publicar post do dia → Run workflow**. Marque "Só montar as imagens" pra testar sem publicar.
 
-Fontes: Oswald e Inter (SIL Open Font License).
+Visual: paletas vibrantes em rodízio (pôr do sol, litoral, pista, serra), título em "fitas" coloridas, cartão branco com faixa de estrada e fechamento com estrada e chamadas pro motociclista.
+
+Fontes: Poppins, Oswald e Inter (SIL Open Font License).
