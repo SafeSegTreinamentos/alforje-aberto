@@ -17,6 +17,9 @@ Perfil de Instagram **@alforjeaberto**: destinos pra conhecer de moto, no Brasil
   `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management`.
 - O acesso aos dados do token vence a cada ~90 dias: gere um novo no Graph API Explorer e atualize o segredo.
 
+- Opcional, pra fotos melhores: segredos `PEXELS_API_KEY` (pexels.com/api) e `PIXABAY_API_KEY` (pixabay.com/api/docs).
+  O script tenta Pexels → Pixabay → Wikimedia Commons, e só usa foto de banco quando a descrição cita o lugar.
+
 ## Rodar na mão
 
 Aba **Actions → Publicar post do dia → Run workflow**. Marque "Só montar as imagens" pra testar sem publicar.

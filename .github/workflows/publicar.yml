@@ -37,5 +37,7 @@ jobs:
       - name: Montar e publicar
         env:
           IG_USER_TOKEN: ${{ secrets.IG_USER_TOKEN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           DRY_RUN: ${{ inputs.teste && '1' || '0' }}
         run: python scripts/publish.py

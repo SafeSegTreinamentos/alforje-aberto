@@ -103,7 +103,7 @@ def sepia(img):
     return espalhamento < 0.03 and media < 60
 
 
-def buscar_foto(termo, usadas):
+def buscar_wikimedia(termo, usadas):
     params = {
         "action": "query", "format": "json", "generator": "search",
         "gsrsearch": f"{termo} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 15,
@@ -130,7 +130,91 @@ def buscar_foto(termo, usadas):
         if colorido(foto) < 15 or sepia(foto):  # descarta preto e branco / sépia / foto antiga
             continue
         usadas.add(p["title"])
-        return foto, f"{autor[:60]} ({licenca})"
+        return foto, f"{autor[:60]} ({licenca}, Wikimedia Commons)"
+    return None, None
+
+
+# Bancos de fotos gratuitos (opcionais): só entram se a chave estiver nos segredos.
+GENERICAS = {"serra", "estrada", "rota", "ruta", "road", "pass", "passo", "parque", "nacional", "brasil",
+             "brazil", "minas", "gerais", "roteiro", "motorcycle", "motorcyclist", "dica", "costa", "cidade"}
+
+
+def _normal(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t.lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def _relevante(termo, descricao):
+    """A foto do banco precisa citar o lugar: evita foto genérica vendida como o destino."""
+    desc = _normal(descricao)
+    palavras = [w for w in re.findall(r"[a-z]+", _normal(termo)) if len(w) >= 4 and w not in GENERICAS]
+    if not palavras:
+        return False
+    if not any(w in desc for w in palavras):
+        return False
+    if "motorcycl" in _normal(termo) and not any(m in desc for m in ("motorcycl", "motorbike", "biker", "moto")):
+        return False
+    return True
+
+
+def _baixar(url):
+    r = requests.get(url, headers=UA, timeout=120)
+    r.raise_for_status()
+    return Image.open(BytesIO(r.content)).convert("RGB")
+
+
+def buscar_pexels(termo, usadas):
+    chave = os.environ.get("PEXELS_API_KEY")
+    if not chave:
+        return None, None
+    try:
+        r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": chave, **UA}, timeout=60,
+                         params={"query": termo, "per_page": 30, "orientation": "portrait"})
+        r.raise_for_status()
+        for f in r.json().get("photos", []):
+            ident = f"pexels:{f['id']}"
+            if ident in usadas or f.get("width", 0) < 1080:
+                continue
+            if not _relevante(termo, f"{f.get('alt', '')} {f.get('url', '')}"):
+                continue
+            foto = _baixar(f["src"].get("large2x") or f["src"]["original"])
+            usadas.add(ident)
+            return foto, f"{f.get('photographer', 'autor')[:60]} (Pexels)"
+    except Exception as e:
+        print("Pexels falhou:", e)
+    return None, None
+
+
+def buscar_pixabay(termo, usadas):
+    chave = os.environ.get("PIXABAY_API_KEY")
+    if not chave:
+        return None, None
+    try:
+        r = requests.get("https://pixabay.com/api/", headers=UA, timeout=60,
+                         params={"key": chave, "q": termo[:100], "image_type": "photo", "per_page": 30,
+                                 "safesearch": "true", "min_width": 1080})
+        r.raise_for_status()
+        for f in r.json().get("hits", []):
+            ident = f"pixabay:{f['id']}"
+            if ident in usadas:
+                continue
+            if not _relevante(termo, f"{f.get('tags', '')} {f.get('pageURL', '')}"):
+                continue
+            foto = _baixar(f["largeImageURL"])
+            usadas.add(ident)
+            return foto, f"{f.get('user', 'autor')[:60]} (Pixabay)"
+    except Exception as e:
+        print("Pixabay falhou:", e)
+    return None, None
+
+
+def buscar_foto(termo, usadas):
+    """Tenta Pexels, depois Pixabay, depois Wikimedia Commons."""
+    for fonte_fotos in (buscar_pexels, buscar_pixabay, buscar_wikimedia):
+        foto, cred = fonte_fotos(termo, usadas)
+        if foto is not None:
+            return foto, cred
     return None, None
 
 
@@ -528,7 +612,7 @@ def main():
 
     legenda = post["legenda"].strip()
     if creditos:
-        legenda += "\n\n📸 Fotos: " + "; ".join(creditos) + " — via Wikimedia Commons"
+        legenda += "\n\n📸 Fotos: " + "; ".join(creditos)
     legenda += "\n\n🤖 Post criado por IA\n\n" + post["hashtags"].strip()
     (pasta / "legenda.txt").write_text(legenda, encoding="utf-8")
 
