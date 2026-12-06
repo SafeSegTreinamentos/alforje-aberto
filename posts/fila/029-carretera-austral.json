@@ -1,0 +1,39 @@
+{
+  "id": "029-carretera-austral",
+  "titulo": "Carretera Austral",
+  "local": "Patagônia, Chile",
+  "slides": [
+    {
+      "foto": "Carretera Austral",
+      "titulo": "Rumo ao fim",
+      "texto": "Saindo de Puerto Montt, a Ruta 7 se enfia na Patagônia chilena: floresta fria, fiorde, geleira pendurada no morro e o mundo ficando cada vez mais vazio."
+    },
+    {
+      "foto": "Parque Pumalín",
+      "titulo": "Floresta molhada",
+      "texto": "No começo, árvore gigante, samambaia e chuva fina batendo na viseira. Cheiro de mata úmida o dia todo e cachoeira brotando da beira da estrada."
+    },
+    {
+      "foto": "Carretera Austral gravel road",
+      "titulo": "Rípio e balsa",
+      "texto": "Muito trecho já é asfalto, mas o rípio solto ainda aparece. E tem balsa no caminho: a gente desliga a moto, encosta na amurada e só olha.",
+      "moto": true
+    },
+    {
+      "foto": "Lago General Carrera",
+      "titulo": "Azul impossível",
+      "texto": "Aí surge o Lago General Carrera, de um azul que parece pintado. O vento patagônico empurra a moto de lado e a gente segura firme, rindo."
+    },
+    {
+      "foto": "Capillas de Mármol",
+      "titulo": "Capelas de mármore",
+      "texto": "Perto de Puerto Río Tranquilo, um barco leva até as Capillas de Mármol: cavernas de pedra listrada refletindo a água do lago. Vale cada quilômetro."
+    }
+  ],
+  "fechamento": {
+    "titulo": "Sem pressa, sem sinal",
+    "texto": "Salva o post e chama quem toparia sumir uns dias na Patagônia."
+  },
+  "legenda": "Tem estrada que a gente não atravessa: a gente se perde nela. 🏔️\n\nA Carretera Austral liga Puerto Montt ao sul da Patagônia chilena entre florestas, fiordes, lagos de cor absurda e trechos de rípio que pedem calma. É vento na cara, balsa no caminho e silêncio do tamanho do mundo.\n\n📍 Ruta 7, Chile, de Puerto Montt até Villa O'Higgins\n☀️ Verão austral, de dezembro a março: dias longos e menos frio\n⛽ Postos espaçados: tanque cheio sempre que der e galão extra é bem-vindo\n\nTu encarava o rípio da Austral ou ficava só no asfalto? 👇",
+  "hashtags": "#carreteraaustral #patagonia #chile #ruta7 #lagogeneralcarrera #estradasdomundo #viagemdemoto #mototurismo #alforjeaberto"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "034-dica-rodar-em-grupo",
+  "titulo": "Rodar em grupo",
+  "local": "Dica de viagem",
+  "slides": [
+    {
+      "foto": "motorcycle group ride",
+      "titulo": "Bonde na estrada",
+      "texto": "Viajar com os parceiros é das melhores coisas da moto: risada no posto, café dividido, foto no mirante. Mas grupo bom é grupo que combina antes."
+    },
+    {
+      "foto": "motorcyclists briefing",
+      "titulo": "1. Conversa antes",
+      "texto": "Antes de dar a partida: rota, paradas, onde abastecer e quem vai na frente. Cinco minutos de conversa evitam muita dor de cabeça."
+    },
+    {
+      "foto": "motorcycles staggered formation",
+      "titulo": "2. Zigue-zague",
+      "texto": "Em fila escalonada, cada moto na sua metade da faixa, com distância pra frear. Nada de andar lado a lado colado no parceiro.",
+      "moto": true
+    },
+    {
+      "foto": "motorcycle convoy road",
+      "titulo": "3. Ritmo do mais lento",
+      "texto": "O grupo anda no passo de quem tem menos experiência ou moto menor. Ninguém precisa pilotar acima do próprio limite pra acompanhar."
+    },
+    {
+      "foto": "motorcycles parked gas station",
+      "titulo": "4. Ponto de encontro",
+      "texto": "Combina sinais com a mão e um ponto de reencontro a cada trecho. Se alguém se perder, todo mundo sabe onde esperar, sem correria."
+    }
+  ],
+  "fechamento": {
+    "titulo": "5. Ninguém fica",
+    "texto": "Parou um, para todo mundo. A viagem é do grupo inteiro, do primeiro ao último."
+  },
+  "legenda": "Estrada boa fica melhor quando tem parceiro do lado. 🏍️🏍️\n\nRodar em grupo é risada no posto e história pra contar depois. Só que, pra dar certo, todo mundo precisa estar na mesma página antes da primeira curva.\n\n🗺️ Rota, paradas e abastecimento combinados antes de sair\n↔️ Fila em zigue-zague e distância segura entre as motos\n🤝 Ritmo do mais lento e ponto de encontro definido\n\nQuantas motos tinha o maior bonde em que tu já viajou? 👇",
+  "hashtags": "#dicasdeviagem #rodaremgrupo #motoclube #viagemdemoto #mototurismo #motociclismo #segurancanamoto #motoviagem #alforjeaberto"
+}
