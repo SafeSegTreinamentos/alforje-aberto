@@ -1,0 +1,51 @@
+{
+  "id": "044-voce-prefere",
+  "titulo": "Tu prefere?",
+  "local": "Enquete da estrada",
+  "tipo": "enquete",
+  "gancho": "5 escolhas difíceis. Responde com as letras no comentário",
+  "slides": [
+    {
+      "foto": "motorcycle road trip sunset",
+      "titulo": "Tu prefere?",
+      "texto": "Cinco escolhas que dividem qualquer roda de motociclista no posto. Anota tua resposta de cada uma e comenta a sequência no fim.",
+      "moto": true
+    },
+    {
+      "foto": "mountain road curves",
+      "titulo": "Serra ou litoral?",
+      "texto": "A) Serra com curva, frio e café no alto.\nB) Litoral com maresia, reta e peixe frito no fim da tarde."
+    },
+    {
+      "foto": "dirt road motorcycle",
+      "titulo": "Asfalto ou terra?",
+      "texto": "A) Asfalto liso, ritmo constante e curva bem desenhada.\nB) Estradão de terra, poeira, cascalho e lugar onde pouca gente chega.",
+      "moto": true
+    },
+    {
+      "foto": "motorcyclist alone road",
+      "titulo": "Sozinho ou em grupo?",
+      "texto": "A) Sozinho, no teu tempo, parando onde der vontade.\nB) Em grupo, com o bonde, risada no posto e história pra contar."
+    },
+    {
+      "foto": "motorcycle camping tent",
+      "titulo": "Barraca ou pousada?",
+      "texto": "A) Barraca, fogueira e céu estrelado.\nB) Pousada, banho quente, cama boa e café da manhã."
+    },
+    {
+      "foto": "motorcycle snow mountain",
+      "titulo": "Frio ou calor?",
+      "texto": "A) Frio de serra com segunda pele e luva grossa.\nB) Calor de sertão com jaqueta ventilada e muita água."
+    }
+  ],
+  "fechamento": {
+    "titulo": "Comenta aí",
+    "texto": "Responde a sequência, tipo A-B-B-A-A, e manda pro parceiro responder também.",
+    "botoes": [
+      "COMENTA A SEQUÊNCIA",
+      "MANDA PRO PARCEIRO"
+    ]
+  },
+  "legenda": "Cinco escolhas que dividem qualquer roda de motociclista. 🤔🏍️\n\nNão tem resposta certa, mas tem resposta que diz muito sobre o teu jeito de viajar de moto.\n\n1️⃣ Serra (A) ou litoral (B)?\n2️⃣ Asfalto (A) ou terra (B)?\n3️⃣ Sozinho (A) ou em grupo (B)?\n4️⃣ Barraca (A) ou pousada (B)?\n5️⃣ Frio (A) ou calor (B)?\n\nComenta tua sequência, tipo A-B-B-A-A 👇\n\nE manda pro parceiro pra ver se vocês combinam na estrada.",
+  "hashtags": "#viagemdemoto #mototurismo #motociclismo #vidasobreduasrodas #alforjeaberto"
+}

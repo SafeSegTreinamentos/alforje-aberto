@@ -1,0 +1,91 @@
+{
+  "id": "049-serra-da-ibiapaba",
+  "titulo": "Serra da Ibiapaba",
+  "local": "Ceará, Brasil",
+  "tipo": "destino",
+  "gancho": "Friozinho de serra no meio do sertão cearense",
+  "slides": [
+    {
+      "foto": "Serra da Ibiapaba",
+      "titulo": "Serra no sertão",
+      "texto": "No oeste do Ceará, a Ibiapaba se levanta do sertão como um muro verde. Lá em cima o ar esfria e a paisagem vira outra.",
+      "moto": true
+    },
+    {
+      "foto": "Tianguá Ceará",
+      "titulo": "Subida pra Tianguá",
+      "texto": "A subida da serra em direção a Tianguá é curva e mirante. Lá embaixo, o sertão seco se espalha até sumir de vista."
+    },
+    {
+      "foto": "Parque Nacional de Ubajara",
+      "titulo": "Ubajara",
+      "texto": "O Parque Nacional de Ubajara guarda uma gruta enorme no paredão da serra e trilhas com cachoeira. Pergunta se o bondinho está funcionando."
+    },
+    {
+      "foto": "Viçosa do Ceará",
+      "titulo": "Viçosa do Ceará",
+      "texto": "Cidade colonial com casarão colorido, doce caseiro e a igrejinha lá no alto do morro. Clima de interior e friozinho no fim da tarde."
+    },
+    {
+      "foto": "Ibiapaba mirante",
+      "titulo": "Pôr do sol",
+      "texto": "Na borda da serra, o sol se põe sobre o sertão inteiro. É daqueles momentos em que a gente desliga a moto e esquece do relógio."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha da serra",
+    "itens": [
+      [
+        "Onde",
+        "Oeste do Ceará, na divisa com o Piauí"
+      ],
+      [
+        "Cidades",
+        "Tianguá, Ubajara, Viçosa do Ceará e São Benedito"
+      ],
+      [
+        "De Fortaleza",
+        "Uns 300 km, passando por Sobral"
+      ],
+      [
+        "Melhor época",
+        "Segundo semestre: estrada seca e céu limpo"
+      ],
+      [
+        "Nível",
+        "Fácil a intermediário, com curvas na subida"
+      ],
+      [
+        "Leva",
+        "Casaquinho: à noite a serra esfria"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Fortaleza",
+        "busca": "Fortaleza, CE, Brasil"
+      },
+      {
+        "nome": "Sobral",
+        "busca": "Sobral, CE, Brasil"
+      },
+      {
+        "nome": "Tianguá",
+        "busca": "Tianguá, CE, Brasil"
+      },
+      {
+        "nome": "Ubajara",
+        "busca": "Ubajara, CE, Brasil"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Bora pra serra?",
+    "texto": "Manda pro parceiro que acha que no Ceará só tem praia."
+  },
+  "legenda": "No Ceará tem serra, tem frio e tem curva. ⛰️🌵\n\nA Serra da Ibiapaba fica no oeste do Ceará, na divisa com o Piauí, e muda tudo: sai o sertão quente, entra o clima ameno, a mata verde e cidades como Tianguá, Ubajara e Viçosa do Ceará.\n\n📍 Uns 300 km de Fortaleza, passando por Sobral\n🌄 Parque Nacional de Ubajara, cidade colonial e pôr do sol na borda da serra\n🧥 À noite esfria: leva um casaco\n\nTu já subiu a Ibiapaba? 👇\n\nSalva pro roteiro do Nordeste.",
+  "hashtags": "#serradaibiapaba #ceara #nordeste #viagemdemoto #alforjeaberto"
+}

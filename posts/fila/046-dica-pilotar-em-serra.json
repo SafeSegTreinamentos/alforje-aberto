@@ -1,0 +1,71 @@
+{
+  "id": "046-dica-pilotar-em-serra",
+  "titulo": "Pilotar em serra",
+  "local": "Dica de viagem",
+  "tipo": "dica",
+  "gancho": "O erro mais comum na serra acontece antes da curva",
+  "slides": [
+    {
+      "foto": "mountain road hairpin motorcycle",
+      "titulo": "Serra sem susto",
+      "texto": "Serra é a parte mais gostosa da viagem e também a que mais pede cabeça. Quatro hábitos que fazem a diferença na subida e na descida.",
+      "moto": true
+    },
+    {
+      "foto": "motorcycle braking road",
+      "titulo": "1. Freia antes",
+      "texto": "Toda a frenagem acontece na reta, antes da curva. Na curva, a moto entra já na velocidade certa, sem susto e sem freio no meio."
+    },
+    {
+      "foto": "motorcycle cornering look",
+      "titulo": "2. Olha a saída",
+      "texto": "A moto vai pra onde tu olha. Na curva, gira a cabeça e mira a saída, não o barranco nem o buraco que tu quer evitar.",
+      "moto": true
+    },
+    {
+      "foto": "winding road truck",
+      "titulo": "3. Tua faixa, sempre",
+      "texto": "Nada de cortar curva pela contramão. Fica no teu lado e conta que o caminhão do outro lado pode estar abrindo a curva em cima de ti."
+    },
+    {
+      "foto": "mountain road descent",
+      "titulo": "4. Desce engrenado",
+      "texto": "Na descida, marcha mais baixa e freio motor. Usar só o freio por quilômetros esquenta tudo e tira a força na hora que tu mais precisa."
+    }
+  ],
+  "ficha": {
+    "titulo": "Resumo pra serra",
+    "itens": [
+      [
+        "Antes da curva",
+        "Freia na reta e escolhe a marcha"
+      ],
+      [
+        "Na curva",
+        "Olha pra saída e mantém o acelerador estável"
+      ],
+      [
+        "Posição",
+        "Sempre na tua faixa, longe da linha do meio"
+      ],
+      [
+        "Descida",
+        "Marcha baixa e freio motor"
+      ],
+      [
+        "Pista",
+        "Atenção com areia, óleo e folha molhada"
+      ],
+      [
+        "Ultrapassagem",
+        "Só com visibilidade total, nunca na curva"
+      ]
+    ]
+  },
+  "fechamento": {
+    "titulo": "Curva é festa",
+    "texto": "Manda pro parceiro que vai subir a serra pela primeira vez."
+  },
+  "legenda": "A curva boa começa antes da curva. 🏍️⛰️\n\nSerra é a parte mais gostosa de qualquer viagem de moto, e também a que mais pede atenção. Juntamos quatro hábitos simples que deixam a subida e a descida bem mais seguras.\n\n🛑 Freia na reta, antes de entrar\n👀 Olha pra saída da curva\n↩️ Fica na tua faixa e desce engrenado\n\nQual serra te ensinou mais? 👇\n\nSalva e manda pra quem vai encarar a primeira serra.",
+  "hashtags": "#pilotagem #dicasdemoto #segurancanamoto #viagemdemoto #alforjeaberto"
+}

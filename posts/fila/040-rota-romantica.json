@@ -1,0 +1,100 @@
+{
+  "id": "040-rota-romantica",
+  "titulo": "Rota Romântica",
+  "local": "Serra Gaúcha, Brasil",
+  "tipo": "roteiro",
+  "gancho": "Cuca, café colonial e serra: o roteiro alemão do Sul",
+  "slides": [
+    {
+      "foto": "Rota Romântica Rio Grande do Sul",
+      "titulo": "Rota Romântica",
+      "texto": "Da região metropolitana de Porto Alegre até São Francisco de Paula, o roteiro passa por cidades de colonização alemã, subindo a serra devagarinho.",
+      "moto": true
+    },
+    {
+      "foto": "Ivoti Rio Grande do Sul",
+      "titulo": "Parada 1: Ivoti",
+      "texto": "As casas enxaimel do Núcleo de Casas Enxaimel mostram como viviam os primeiros colonos. Lugar pra caminhar e esticar as pernas."
+    },
+    {
+      "foto": "Nova Petrópolis",
+      "titulo": "Parada 2: Nova Petrópolis",
+      "texto": "Jardim pra todo lado, labirinto verde na praça e o melhor café colonial do roteiro. Vai com fome, que a mesa não acaba."
+    },
+    {
+      "foto": "Gramado Rio Grande do Sul",
+      "titulo": "Parada 3: Gramado",
+      "texto": "Movimento, chocolate e rua de pedra. A moto fica no estacionamento e a gente caminha pela Borges de Medeiros até o lago Negro."
+    },
+    {
+      "foto": "Cascata do Caracol Canela",
+      "titulo": "Parada 4: Canela",
+      "texto": "Pertinho de Gramado, a Cascata do Caracol despenca no meio da mata. Dá pra ver do mirante sem tirar a bota."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha do roteiro",
+    "itens": [
+      [
+        "Trajeto",
+        "São Leopoldo → Nova Petrópolis → Gramado → São Francisco de Paula"
+      ],
+      [
+        "Estradas",
+        "BR-116 até Nova Petrópolis, depois RS-235"
+      ],
+      [
+        "Tempo",
+        "Dá em 1 dia corrido; melhor em 2 ou 3"
+      ],
+      [
+        "Melhor época",
+        "Outono e primavera; inverno é frio de verdade"
+      ],
+      [
+        "Nível",
+        "Fácil, mas com tráfego pesado na BR-116"
+      ],
+      [
+        "Pra comer",
+        "Café colonial em Nova Petrópolis"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O roteiro",
+    "pontos": [
+      {
+        "nome": "São Leopoldo",
+        "busca": "São Leopoldo, RS, Brasil"
+      },
+      {
+        "nome": "Ivoti",
+        "busca": "Ivoti, RS, Brasil"
+      },
+      {
+        "nome": "Nova Petrópolis",
+        "busca": "Nova Petrópolis, RS, Brasil"
+      },
+      {
+        "nome": "Gramado",
+        "busca": "Gramado, RS, Brasil"
+      },
+      {
+        "nome": "Canela",
+        "busca": "Canela, RS, Brasil"
+      },
+      {
+        "nome": "São Francisco de Paula",
+        "rotulo": "S. Francisco de Paula",
+        "busca": "São Francisco de Paula, RS, Brasil"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Bom apetite",
+    "texto": "Manda pro parceiro que vai contigo só pelo café colonial."
+  },
+  "legenda": "Roteiro bom é aquele que termina numa mesa de café colonial. ☕🥨\n\nA Rota Romântica passa por cidades de colonização alemã entre a região metropolitana de Porto Alegre e São Francisco de Paula, na Serra Gaúcha. Tem casa enxaimel, jardim, cuca, cachoeira e muita curva no caminho.\n\n🛣️ São Leopoldo → Ivoti → Nova Petrópolis → Gramado → Canela → São Francisco de Paula\n🗓️ Dá em um dia, mas rende mais em dois ou três\n⚠️ BR-116 tem muito caminhão: paciência e ultrapassagem só com visibilidade\n\nQual parada te segurava mais tempo? 👇\n\nSalva pra fazer no próximo feriado.",
+  "hashtags": "#rotaromantica #serragaucha #gramado #viagemdemoto #alforjeaberto"
+}

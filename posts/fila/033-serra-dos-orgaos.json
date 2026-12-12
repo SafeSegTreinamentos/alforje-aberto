@@ -32,8 +32,60 @@
   ],
   "fechamento": {
     "titulo": "Sobe pro frio",
-    "texto": "Salva o post e chama quem troca o calor do Rio por um café na serra."
+    "texto": "Manda pro parceiro que troca o calor do Rio por um café na serra."
   },
-  "legenda": "Do calor do Rio ao friozinho da montanha em pouco mais de uma hora. ⛰️\n\nA subida da Serra dos Órgãos pela Rio-Teresópolis é curva, Mata Atlântica e o Dedo de Deus olhando a gente o tempo todo. Lá em cima, Teresópolis e Nova Friburgo esperam com café e lareira.\n\n📍 BR-116 até Teresópolis, seguindo pela serra até Nova Friburgo\n☀️ Outono e inverno, de abril a agosto: menos chuva e céu mais limpo\n⚠️ Serra com neblina e pista molhada: farol aceso e distância do caminhão\n\nTu prefere serra com neblina ou com céu aberto? 👇",
-  "hashtags": "#serradosorgaos #dedodedeus #teresopolis #novafriburgo #serrafluminense #estradasdobrasil #viagemdemoto #mototurismo #alforjeaberto"
+  "legenda": "Do calor do Rio ao friozinho da montanha em pouco mais de uma hora. ⛰️\n\nA subida da Serra dos Órgãos pela Rio-Teresópolis é curva, Mata Atlântica e o Dedo de Deus olhando a gente o tempo todo. Lá em cima, Teresópolis e Nova Friburgo esperam com café e lareira.\n\n📍 BR-116 até Teresópolis, seguindo pela serra até Nova Friburgo\n☀️ Outono e inverno, de abril a agosto: menos chuva e céu mais limpo\n⚠️ Serra com neblina e pista molhada: farol aceso e distância do caminhão\n\nTu prefere serra com neblina ou com céu aberto? 👇\n\nSalva pra ter a ficha na hora do rolê e manda pro parceiro de estrada.",
+  "hashtags": "#serradosorgaos #teresopolis #viagemdemoto #mototurismo #alforjeaberto",
+  "tipo": "roteiro",
+  "gancho": "Do calor do Rio ao frio da serra em pouco mais de 1 hora",
+  "ficha": {
+    "titulo": "Ficha da serra",
+    "itens": [
+      [
+        "Estradas",
+        "BR-116 (Rio–Teresópolis) e RJ-130 até Nova Friburgo"
+      ],
+      [
+        "Altitude",
+        "Teresópolis fica perto dos 900 m; Friburgo, uns 850 m"
+      ],
+      [
+        "Pedágio",
+        "Sim, na BR-116 antes da subida"
+      ],
+      [
+        "Melhor época",
+        "Abril a agosto: menos chuva e céu mais limpo"
+      ],
+      [
+        "Nível",
+        "Intermediário: serra de curvas, neblina e caminhão"
+      ],
+      [
+        "Parada obrigatória",
+        "Mirante do Soberbo, de frente pro Dedo de Deus"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Rio de Janeiro",
+        "busca": "Rio de Janeiro, RJ, Brasil"
+      },
+      {
+        "nome": "Guapimirim",
+        "busca": "Guapimirim, RJ, Brasil"
+      },
+      {
+        "nome": "Teresópolis",
+        "busca": "Teresópolis, RJ, Brasil"
+      },
+      {
+        "nome": "Nova Friburgo",
+        "busca": "Nova Friburgo, RJ, Brasil"
+      }
+    ]
+  }
 }

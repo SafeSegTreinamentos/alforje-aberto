@@ -32,8 +32,64 @@
   ],
   "fechamento": {
     "titulo": "Pacífico à direita",
-    "texto": "Salva o post e marca quem faria a Highway 1 contigo."
+    "texto": "Manda pra quem faria a Highway 1 contigo."
   },
   "legenda": "Tem estrada que parece ter sido feita só pra gente olhar o mar. 🌊\n\nEm Big Sur, a Highway 1 percorre as falésias da costa da Califórnia entre Carmel e San Simeon, com pontes sobre cânions, cachoeira caindo na praia e neblina subindo do Pacífico.\n\n📍 California State Route 1, entre Carmel e San Simeon\n☀️ Primavera e outono costumam ter menos neblina que o verão\n⚠️ Deslizamentos às vezes fecham trechos: confere a situação da estrada antes de ir\n\nTu fazia a Highway 1 de norte a sul ou de sul a norte? 👇",
-  "hashtags": "#bigsur #highway1 #california #pacificcoasthighway #bixbybridge #estradasdomundo #viagemdemoto #mototurismo #alforjeaberto"
+  "hashtags": "#bigsur #highway1 #california #viagemdemoto #alforjeaberto",
+  "tipo": "destino",
+  "gancho": "A estrada onde a Califórnia despenca no Pacífico",
+  "ficha": {
+    "titulo": "Ficha da estrada",
+    "itens": [
+      [
+        "Estrada",
+        "California State Route 1 (Highway 1)"
+      ],
+      [
+        "Trecho",
+        "De Carmel a San Simeon, uns 150 km de costa"
+      ],
+      [
+        "Melhor época",
+        "Primavera e outono, com menos neblina"
+      ],
+      [
+        "Atenção",
+        "Deslizamentos fecham trechos: confere antes de ir"
+      ],
+      [
+        "Abastecer",
+        "Posto é raro e caro no meio: sai de tanque cheio"
+      ],
+      [
+        "Parada obrigatória",
+        "Ponte de Bixby Creek e McWay Falls"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Carmel",
+        "busca": "Carmel-by-the-Sea, California"
+      },
+      {
+        "nome": "Bixby Bridge",
+        "busca": "Bixby Creek Bridge, California",
+        "lat": 36.3715,
+        "lon": -121.9017
+      },
+      {
+        "nome": "McWay Falls",
+        "busca": "McWay Falls, California",
+        "lat": 36.158,
+        "lon": -121.672
+      },
+      {
+        "nome": "San Simeon",
+        "busca": "San Simeon, California"
+      }
+    ]
+  }
 }

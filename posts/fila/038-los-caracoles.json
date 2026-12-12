@@ -1,0 +1,98 @@
+{
+  "id": "038-los-caracoles",
+  "titulo": "Los Caracoles",
+  "local": "Cordilheira dos Andes, Chile",
+  "tipo": "destino",
+  "gancho": "29 curvas fechadas empilhadas na Cordilheira dos Andes",
+  "slides": [
+    {
+      "foto": "Caracoles Paso Los Libertadores",
+      "titulo": "Los Caracoles",
+      "texto": "No caminho entre Mendoza e Santiago, do lado chileno, a estrada desce a montanha em zigue-zague. Lá de cima parece desenho.",
+      "moto": true
+    },
+    {
+      "foto": "Mendoza Uspallata road",
+      "titulo": "Saindo de Mendoza",
+      "texto": "A viagem começa entre vinhedos e segue pelo vale do rio Mendoza, subindo a cordilheira com montanha colorida de todos os lados."
+    },
+    {
+      "foto": "Aconcagua",
+      "titulo": "Olha o Aconcágua",
+      "texto": "Perto da fronteira, uma parada no parque provincial mostra o Aconcágua, a montanha mais alta das Américas. Vale cada grau de frio."
+    },
+    {
+      "foto": "Cristo Redentor tunnel Andes",
+      "titulo": "A fronteira",
+      "texto": "A passagem pra o Chile é pelo túnel Cristo Redentor, a mais de 3 mil metros de altitude. A aduana é logo ali, então separa os documentos."
+    },
+    {
+      "foto": "Portillo Chile",
+      "titulo": "As 29 curvas",
+      "texto": "Logo depois de Portillo começam os caracoles: 29 curvas fechadas, uma em cima da outra. Desce engrenado, com calma e caminhão pra todo lado.",
+      "moto": true
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha da travessia",
+    "itens": [
+      [
+        "Rota",
+        "Mendoza → Santiago pela Ruta 7 (AR) e Ruta 60 (CL)"
+      ],
+      [
+        "Altitude",
+        "Passa dos 3 mil metros no túnel da fronteira"
+      ],
+      [
+        "Melhor época",
+        "Verão; no inverno a neve pode fechar o passo"
+      ],
+      [
+        "Documentos",
+        "Documento da moto e seguro Carta Verde (Mercosul)"
+      ],
+      [
+        "Nível",
+        "Intermediário: altitude, vento, frio e caminhões"
+      ],
+      [
+        "Antes de ir",
+        "Confere se o passo está aberto no dia"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "A travessia",
+    "pontos": [
+      {
+        "nome": "Mendoza",
+        "busca": "Mendoza, Argentina"
+      },
+      {
+        "nome": "Uspallata",
+        "busca": "Uspallata, Mendoza, Argentina"
+      },
+      {
+        "nome": "Portillo",
+        "busca": "Portillo, Los Andes, Chile",
+        "lat": -32.834,
+        "lon": -70.128
+      },
+      {
+        "nome": "Los Andes",
+        "busca": "Los Andes, Valparaíso, Chile"
+      },
+      {
+        "nome": "Santiago",
+        "busca": "Santiago, Chile"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Bora cruzar?",
+    "texto": "Manda pro parceiro que topa atravessar a cordilheira contigo."
+  },
+  "legenda": "Lá de cima, parece que alguém desenhou a estrada com a mão. 🏔️\n\nOs Caracoles ficam no Paso Los Libertadores, a travessia mais usada entre Mendoza (Argentina) e Santiago (Chile). São 29 curvas fechadas descendo a Cordilheira dos Andes logo depois de Portillo, num roteiro que passa pelo Aconcágua e pelo túnel Cristo Redentor.\n\n📍 Ruta 7 (Argentina) e Ruta 60 (Chile)\n❄️ No inverno a neve pode fechar o passo: confere a situação no dia\n📄 Documento da moto e seguro Carta Verde pra rodar no Mercosul\n\nTu encarava a travessia dos Andes de moto? 👇\n\nSalva pra planejar a tua.",
+  "hashtags": "#caracoles #cordilheiradosandes #chile #viagemdemoto #alforjeaberto"
+}

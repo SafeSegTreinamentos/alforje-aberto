@@ -1,0 +1,91 @@
+{
+  "id": "047-roteiro-foz-do-iguacu",
+  "titulo": "Curitiba a Foz do Iguaçu",
+  "local": "Paraná, Brasil",
+  "tipo": "roteiro",
+  "gancho": "Atravessar o Paraná inteiro pra ver as Cataratas de perto",
+  "slides": [
+    {
+      "foto": "Iguazu Falls",
+      "titulo": "Rumo às Cataratas",
+      "texto": "De Curitiba a Foz do Iguaçu, a BR-277 cruza o Paraná de leste a oeste. No fim da estrada, um dos lugares mais impressionantes do planeta.",
+      "moto": true
+    },
+    {
+      "foto": "BR-277 Paraná",
+      "titulo": "Cruzando o Paraná",
+      "texto": "Campo, araucária e plantação até o horizonte. Estrada boa e longa, com Guarapuava e Cascavel como paradas naturais pra dormir."
+    },
+    {
+      "foto": "Garganta do Diabo Iguaçu",
+      "titulo": "Garganta do Diabo",
+      "texto": "Do lado brasileiro, a passarela leva até pertinho da Garganta do Diabo. O barulho e o spray de água chegam antes da vista."
+    },
+    {
+      "foto": "Itaipu Dam",
+      "titulo": "Itaipu",
+      "texto": "A usina de Itaipu, na fronteira com o Paraguai, impressiona pelo tamanho. A visita guiada mostra a barragem de cima e de dentro."
+    },
+    {
+      "foto": "Marco das Três Fronteiras",
+      "titulo": "Três países",
+      "texto": "No Marco das Três Fronteiras, os rios Iguaçu e Paraná se encontram. Do mirante dá pra ver Argentina e Paraguai ao mesmo tempo."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha do roteiro",
+    "itens": [
+      [
+        "Trajeto",
+        "Curitiba → Guarapuava → Cascavel → Foz do Iguaçu"
+      ],
+      [
+        "Estrada",
+        "BR-277, com vários trechos duplicados"
+      ],
+      [
+        "Tempo",
+        "Ida em 1 ou 2 dias; 2 dias em Foz no mínimo"
+      ],
+      [
+        "Pedágio",
+        "Sim, várias praças pelo caminho"
+      ],
+      [
+        "Melhor época",
+        "O ano todo; no verão as quedas ficam mais cheias"
+      ],
+      [
+        "Lado argentino",
+        "Leva documento e Carta Verde se for de moto"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Curitiba",
+        "busca": "Curitiba, PR, Brasil"
+      },
+      {
+        "nome": "Guarapuava",
+        "busca": "Guarapuava, PR, Brasil"
+      },
+      {
+        "nome": "Cascavel",
+        "busca": "Cascavel, PR, Brasil"
+      },
+      {
+        "nome": "Foz do Iguaçu",
+        "busca": "Foz do Iguaçu, PR, Brasil"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Molha a viseira",
+    "texto": "Manda pro parceiro que ainda não viu as Cataratas de perto."
+  },
+  "legenda": "No fim da BR-277 tem uma recompensa daquelas. 💦\n\nDe Curitiba a Foz do Iguaçu são uns 640 km cruzando o Paraná inteiro de leste a oeste, entre campo, araucária e plantação. Em Foz, as Cataratas do Iguaçu, a usina de Itaipu e o Marco das Três Fronteiras.\n\n🛣️ Curitiba → Guarapuava → Cascavel → Foz do Iguaçu\n🗓️ Ida em 1 ou 2 dias, e pelo menos 2 dias em Foz\n💳 BR-277 tem várias praças de pedágio\n\nTu via as Cataratas do lado brasileiro ou do argentino? 👇\n\nSalva pro roteiro.",
+  "hashtags": "#fozdoiguacu #cataratasdoiguacu #parana #viagemdemoto #alforjeaberto"
+}

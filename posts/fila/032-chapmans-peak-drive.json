@@ -32,8 +32,58 @@
   ],
   "fechamento": {
     "titulo": "Ida e volta",
-    "texto": "Salva o post e marca quem faria essa estrada duas vezes no mesmo dia."
+    "texto": "Manda pro parceiro que faria essa estrada duas vezes no mesmo dia."
   },
   "legenda": "Poucos quilômetros, mais de cem curvas e o Atlântico inteiro do lado. 🌊\n\nA Chapman's Peak Drive foi recortada na encosta da montanha entre Hout Bay e Noordhoek, na Cidade do Cabo. É uma estrada curta, mas cada curva abre um quadro diferente de mar e rocha.\n\n📍 Península do Cabo, África do Sul\n💳 Estrada com pedágio, e pode fechar com chuva forte ou risco de queda de pedra\n☀️ Verão austral, de novembro a março, tem os dias mais firmes\n\nTu esticava até o Cabo da Boa Esperança ou voltava pela mesma estrada? 👇",
-  "hashtags": "#chapmanspeak #capetown #cidadedocabo #africadosul #houtbay #estradasdomundo #viagemdemoto #mototurismo #alforjeaberto"
+  "hashtags": "#chapmanspeak #cidadedocabo #africadosul #viagemdemoto #alforjeaberto",
+  "tipo": "destino",
+  "gancho": "Mais de 100 curvas penduradas sobre o Atlântico",
+  "ficha": {
+    "titulo": "Ficha da estrada",
+    "itens": [
+      [
+        "Onde",
+        "Cidade do Cabo, entre Hout Bay e Noordhoek"
+      ],
+      [
+        "Extensão",
+        "Uns 9 km de estrada na encosta"
+      ],
+      [
+        "Pedágio",
+        "Sim, cobrado na praça do lado de Hout Bay"
+      ],
+      [
+        "Melhor época",
+        "Verão austral, de novembro a março"
+      ],
+      [
+        "Atenção",
+        "Fecha com chuva forte ou risco de queda de pedra"
+      ],
+      [
+        "Emenda boa",
+        "Cabo da Boa Esperança, mais ao sul"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Hout Bay",
+        "busca": "Hout Bay, Cape Town, South Africa"
+      },
+      {
+        "nome": "Chapman's Peak",
+        "busca": "Chapman's Peak Drive, Cape Town",
+        "lat": -34.0886,
+        "lon": 18.3592
+      },
+      {
+        "nome": "Noordhoek",
+        "busca": "Noordhoek, Cape Town, South Africa"
+      }
+    ]
+  }
 }

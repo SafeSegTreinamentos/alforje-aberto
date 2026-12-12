@@ -1,0 +1,106 @@
+{
+  "id": "050-route-66",
+  "titulo": "Route 66",
+  "local": "Estados Unidos",
+  "tipo": "roteiro",
+  "gancho": "A estrada mais famosa do mundo fez 100 anos em 2026",
+  "slides": [
+    {
+      "foto": "Route 66 sign",
+      "titulo": "Route 66",
+      "texto": "Criada em 1926, a Route 66 ligava Chicago a Santa Monica, cruzando oito estados. Em 2026 completou 100 anos, e continua no sonho de todo motociclista.",
+      "moto": true
+    },
+    {
+      "foto": "Route 66 Chicago begin sign",
+      "titulo": "O começo",
+      "texto": "Tudo começa numa placa no centro de Chicago. Dali pra frente são uns 3.900 km rumo ao oeste, cidade pequena atrás de cidade pequena."
+    },
+    {
+      "foto": "Cadillac Ranch Amarillo",
+      "titulo": "Cadillac Ranch",
+      "texto": "No Texas, perto de Amarillo, dez Cadillacs enterrados de bico no chão, cobertos de tinta spray. Leva uma lata e deixa tua marca."
+    },
+    {
+      "foto": "Route 66 Arizona desert",
+      "titulo": "Deserto do Arizona",
+      "texto": "No Arizona, a estrada atravessa deserto, posto antigo e lanchonete de beira de estrada que parou nos anos 50. Cenário de filme.",
+      "moto": true
+    },
+    {
+      "foto": "Santa Monica Pier Route 66",
+      "titulo": "Fim da linha",
+      "texto": "A viagem termina no píer de Santa Monica, de frente pro Pacífico, com a placa de fim da Route 66. Missão cumprida."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha da estrada",
+    "itens": [
+      [
+        "Trajeto",
+        "Chicago (Illinois) → Santa Monica (Califórnia)"
+      ],
+      [
+        "Extensão",
+        "Uns 3.900 km, por 8 estados"
+      ],
+      [
+        "Tempo",
+        "De 2 a 3 semanas pra curtir sem pressa"
+      ],
+      [
+        "Melhor época",
+        "Primavera e outono; verão é muito quente no deserto"
+      ],
+      [
+        "Hoje",
+        "Parte virou interestadual: segue as placas 'Historic Route 66'"
+      ],
+      [
+        "Moto",
+        "Dá pra alugar em Chicago e devolver em Los Angeles"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "sem_km": true,
+    "resumo": "≈ 3.900 km por 8 estados",
+    "pontos": [
+      {
+        "nome": "Chicago",
+        "busca": "Chicago, Illinois"
+      },
+      {
+        "nome": "St. Louis",
+        "busca": "St. Louis, Missouri"
+      },
+      {
+        "nome": "Oklahoma City",
+        "busca": "Oklahoma City, Oklahoma"
+      },
+      {
+        "nome": "Amarillo",
+        "busca": "Amarillo, Texas"
+      },
+      {
+        "nome": "Albuquerque",
+        "busca": "Albuquerque, New Mexico"
+      },
+      {
+        "nome": "Flagstaff",
+        "busca": "Flagstaff, Arizona"
+      },
+      {
+        "nome": "Santa Monica",
+        "busca": "Santa Monica, California"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Get your kicks",
+    "texto": "Manda pro parceiro que tem a Route 66 na lista da vida."
+  },
+  "legenda": "100 anos e ainda é a estrada mais sonhada do mundo. 🇺🇸🏍️\n\nA Route 66 foi criada em 1926 pra ligar Chicago a Santa Monica, cruzando oito estados americanos em uns 3.900 km. Hoje boa parte virou interestadual, mas os trechos históricos continuam lá, com posto antigo, lanchonete dos anos 50 e o deserto do Arizona.\n\n🛣️ Chicago → St. Louis → Oklahoma City → Amarillo → Albuquerque → Flagstaff → Santa Monica\n🗓️ De 2 a 3 semanas pra fazer com calma\n🏍️ Dá pra alugar a moto em Chicago e devolver em Los Angeles\n\nA Route 66 tá na tua lista? 👇\n\nSalva pro dia em que tu for.",
+  "hashtags": "#route66 #estadosunidos #estradasdomundo #viagemdemoto #alforjeaberto"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "048-ruta-siete-lagos",
+  "titulo": "Ruta de los Siete Lagos",
+  "local": "Patagônia, Argentina",
+  "tipo": "destino",
+  "gancho": "Um lago azul atrás do outro na Patagônia argentina",
+  "slides": [
+    {
+      "foto": "Ruta de los Siete Lagos",
+      "titulo": "Sete lagos",
+      "texto": "Entre San Martín de los Andes e Villa La Angostura, a Ruta 40 passa colada em lago de água azul, bosque e montanha nevada.",
+      "moto": true
+    },
+    {
+      "foto": "San Martín de los Andes",
+      "titulo": "Largada",
+      "texto": "San Martín de los Andes, na beira do lago Lácar, tem cara de vila alpina. Bom lugar pra dormir antes e sair cedo."
+    },
+    {
+      "foto": "Lago Machónico",
+      "titulo": "Lago atrás de lago",
+      "texto": "Machónico, Escondido, Correntoso, Espejo, Villarino, Falkner: cada curva abre um lago diferente e dá vontade de parar em todos.",
+      "moto": true
+    },
+    {
+      "foto": "Lago Espejo Argentina",
+      "titulo": "Água de espelho",
+      "texto": "No lago Espejo, a água parada reflete a montanha inteira. Desliga a moto e escuta: só vento e passarinho."
+    },
+    {
+      "foto": "Villa La Angostura",
+      "titulo": "Chegada",
+      "texto": "Villa La Angostura recebe a gente na beira do Nahuel Huapi, com chocolate quente e cerveja artesanal. Bariloche fica logo adiante."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha da estrada",
+    "itens": [
+      [
+        "Estrada",
+        "Ruta Nacional 40, no trecho dos lagos"
+      ],
+      [
+        "Extensão",
+        "Uns 110 km entre as duas cidades"
+      ],
+      [
+        "Pavimento",
+        "Asfaltada no trecho dos lagos"
+      ],
+      [
+        "Melhor época",
+        "Dezembro a março; outono tem cor de folha"
+      ],
+      [
+        "Atenção",
+        "Muito turista parando nos mirantes e vento forte"
+      ],
+      [
+        "Emenda boa",
+        "Bariloche e o Circuito Chico"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "San Martín de los Andes",
+        "rotulo": "San Martín",
+        "busca": "San Martín de los Andes, Neuquén, Argentina"
+      },
+      {
+        "nome": "Villa La Angostura",
+        "rotulo": "La Angostura",
+        "busca": "Villa La Angostura, Neuquén, Argentina"
+      },
+      {
+        "nome": "Bariloche",
+        "busca": "San Carlos de Bariloche, Río Negro, Argentina"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Conta os lagos",
+    "texto": "Manda pro parceiro que topa a Patagônia contigo."
+  },
+  "legenda": "Sete lagos, uma estrada e nenhuma pressa. 🏞️🇦🇷\n\nA Ruta de los Siete Lagos é o trecho da Ruta 40 entre San Martín de los Andes e Villa La Angostura, na Patagônia argentina. São uns 110 km de lago azul, bosque e montanha nevada, terminando na beira do Nahuel Huapi, pertinho de Bariloche.\n\n📍 Ruta 40, província de Neuquén\n☀️ Dezembro a março; no outono, as folhas ficam vermelhas\n📄 Documento da moto e Carta Verde pra rodar na Argentina\n\nQual lago te faria parar primeiro? 👇\n\nSalva pra viagem da Patagônia.",
+  "hashtags": "#sietelagos #patagonia #argentina #viagemdemoto #alforjeaberto"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "043-roteiro-capitolio",
+  "titulo": "BH a Capitólio",
+  "local": "Minas Gerais, Brasil",
+  "tipo": "roteiro",
+  "gancho": "O \"mar de Minas\" fica a umas 4 horas de BH",
+  "slides": [
+    {
+      "foto": "Capitólio Minas Gerais",
+      "titulo": "Mar de Minas",
+      "texto": "Saindo de Belo Horizonte pela MG-050, o cerrado vai dando lugar às águas verdes do Lago de Furnas e aos cânions de Capitólio.",
+      "moto": true
+    },
+    {
+      "foto": "MG-050 rodovia",
+      "titulo": "Estrada pro oeste",
+      "texto": "A MG-050 passa por Itaúna, Divinópolis e Formiga. Estrada de pista boa, com morro, pasto e pé de ipê na beira."
+    },
+    {
+      "foto": "Cânions de Furnas Capitólio",
+      "titulo": "Os cânions",
+      "texto": "Os paredões de pedra sobem direto da água verde do lago. O passeio de lancha é o jeito clássico de ver de perto."
+    },
+    {
+      "foto": "Mirante dos Cânions Capitólio",
+      "titulo": "Lá de cima",
+      "texto": "No Mirante dos Cânions, a gente vê o lago se espalhando entre as pedras. Chega no fim da tarde, que a luz fica dourada."
+    },
+    {
+      "foto": "cachoeira Capitólio",
+      "titulo": "Cachoeira",
+      "texto": "Tem cachoeira pra todo lado, muitas com trilha curta. Leva um tênis no alforje, que a bota não combina com pedra molhada."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha do roteiro",
+    "itens": [
+      [
+        "Trajeto",
+        "Belo Horizonte → Divinópolis → Formiga → Capitólio"
+      ],
+      [
+        "Estrada",
+        "MG-050, quase toda em pista simples"
+      ],
+      [
+        "Tempo",
+        "Uns 3 dias pra curtir sem correria"
+      ],
+      [
+        "Melhor época",
+        "Abril a setembro: menos chuva e lago cheio"
+      ],
+      [
+        "Pedágio",
+        "Sim, na MG-050"
+      ],
+      [
+        "Atenção",
+        "Segue sempre as orientações dos passeios no lago"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Belo Horizonte",
+        "busca": "Belo Horizonte, MG, Brasil"
+      },
+      {
+        "nome": "Divinópolis",
+        "busca": "Divinópolis, MG, Brasil"
+      },
+      {
+        "nome": "Formiga",
+        "busca": "Formiga, MG, Brasil"
+      },
+      {
+        "nome": "Capitólio",
+        "busca": "Capitólio, MG, Brasil"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Uai, bora?",
+    "texto": "Manda pro parceiro que ainda acha que Minas não tem mar."
+  },
+  "legenda": "Minas não tem mar? Tem sim, sô. 🌊⛰️\n\nDe Belo Horizonte a Capitólio são umas quatro horas pela MG-050, passando por Divinópolis e Formiga até os cânions do Lago de Furnas, o \"mar de Minas\". Lá tem passeio de lancha entre paredões, mirante e cachoeira.\n\n🛣️ BH → Divinópolis → Formiga → Capitólio pela MG-050\n🗓️ Uns 3 dias pra curtir sem pressa\n⚠️ Nos passeios do lago, segue sempre as orientações dos condutores\n\nTu ia de lancha ou ficava na cachoeira? 👇\n\nSalva pro próximo feriado.",
+  "hashtags": "#capitolio #mardeminas #minasgerais #viagemdemoto #alforjeaberto"
+}

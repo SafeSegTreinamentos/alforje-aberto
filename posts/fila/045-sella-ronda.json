@@ -1,0 +1,109 @@
+{
+  "id": "045-sella-ronda",
+  "titulo": "Sella Ronda",
+  "local": "Dolomitas, Itália",
+  "tipo": "destino",
+  "gancho": "4 passos de montanha numa volta só nas Dolomitas",
+  "slides": [
+    {
+      "foto": "Sella group Dolomites",
+      "titulo": "Volta no Sella",
+      "texto": "Nas Dolomitas, quatro passos de montanha contornam o maciço do Sella. Dá pra fazer a volta inteira em um dia e repetir no outro.",
+      "moto": true
+    },
+    {
+      "foto": "Passo Gardena",
+      "titulo": "Passo Gardena",
+      "texto": "Saindo de Corvara, a estrada sobe até o Passo Gardena, a mais de 2.100 metros, com paredões de rocha clara de todos os lados."
+    },
+    {
+      "foto": "Passo Sella",
+      "titulo": "Passo Sella",
+      "texto": "O mais alto da volta, perto dos 2.240 metros. Lá em cima, a vista do Sassolungo parece pintura, e a curva vem atrás de curva.",
+      "moto": true
+    },
+    {
+      "foto": "Passo Pordoi",
+      "titulo": "Passo Pordoi",
+      "texto": "Do outro lado, a descida rumo a Canazei e a subida pro Pordoi: um mar de grampos, um em cima do outro. Pra rodar devagar e repetir."
+    },
+    {
+      "foto": "Passo Campolongo",
+      "titulo": "Passo Campolongo",
+      "texto": "O último é o mais baixinho, entre Arabba e Corvara. Curvas mais suaves pra fechar a volta e fazer a conta de quantas vezes tu parou pra foto."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha da volta",
+    "itens": [
+      [
+        "Os passos",
+        "Gardena, Sella, Pordoi e Campolongo"
+      ],
+      [
+        "Altitude",
+        "De uns 1.900 a uns 2.240 metros"
+      ],
+      [
+        "Volta",
+        "Uns 55 km, em sentido horário ou anti-horário"
+      ],
+      [
+        "Melhor época",
+        "Junho a setembro, com os passos abertos"
+      ],
+      [
+        "Base",
+        "Corvara, Canazei ou Arabba"
+      ],
+      [
+        "Atenção",
+        "Muito ciclista e carro no verão: sai cedo"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "A volta",
+    "pontos": [
+      {
+        "nome": "Corvara",
+        "busca": "Corvara in Badia, Italy"
+      },
+      {
+        "nome": "Passo Gardena",
+        "busca": "Passo Gardena, Italy",
+        "lat": 46.549,
+        "lon": 11.807
+      },
+      {
+        "nome": "Passo Sella",
+        "busca": "Passo Sella, Italy",
+        "lat": 46.508,
+        "lon": 11.763
+      },
+      {
+        "nome": "Passo Pordoi",
+        "busca": "Passo Pordoi, Italy",
+        "lat": 46.488,
+        "lon": 11.811
+      },
+      {
+        "nome": "Arabba",
+        "busca": "Arabba, Italy"
+      },
+      {
+        "nome": "Corvara",
+        "rotulo": "Campolongo",
+        "busca": "Passo Campolongo, Italy",
+        "lat": 46.519,
+        "lon": 11.873
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Mais uma volta?",
+    "texto": "Manda pro parceiro que daria a volta duas vezes no mesmo dia."
+  },
+  "legenda": "Quatro passos de montanha, uma volta só e nenhuma vontade de parar. 🏔️🇮🇹\n\nA Sella Ronda contorna o maciço do Sella, nas Dolomitas, passando pelos passos Gardena, Sella, Pordoi e Campolongo. São uns 55 km de grampo, paredão de rocha e vista de cartão-postal, que dá pra fazer em meio dia.\n\n📍 Entre Corvara, Canazei e Arabba, no norte da Itália\n☀️ Junho a setembro, com os passos abertos\n⚠️ Verão tem muito ciclista e carro: sai cedo e com paciência\n\nTu fazia em sentido horário ou anti-horário? 👇\n\nSalva pro roteiro dos Alpes.",
+  "hashtags": "#sellaronda #dolomitas #italia #viagemdemoto #alforjeaberto"
+}

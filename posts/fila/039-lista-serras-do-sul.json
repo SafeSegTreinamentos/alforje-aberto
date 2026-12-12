@@ -1,0 +1,109 @@
+{
+  "id": "039-lista-serras-do-sul",
+  "titulo": "5 serras do Sul",
+  "local": "Sul do Brasil",
+  "tipo": "lista",
+  "gancho": "Qual dessas tu já subiu? Conta quantas no comentário",
+  "slides": [
+    {
+      "foto": "Serra do Rio do Rastro",
+      "titulo": "5 serras do Sul",
+      "texto": "Pra quem gosta de curva, o Sul do Brasil é parque de diversão. Separamos cinco serras pra colocar no roteiro, do Paraná ao Rio Grande do Sul.",
+      "moto": true
+    },
+    {
+      "foto": "Serra do Rio do Rastro",
+      "titulo": "1. Rio do Rastro (SC)",
+      "texto": "A mais famosa: a SC-390 sobe de Lauro Müller a Bom Jardim da Serra num zigue-zague que todo motociclista quer ver de perto."
+    },
+    {
+      "foto": "Serra do Corvo Branco",
+      "titulo": "2. Corvo Branco (SC)",
+      "texto": "Entre Grão-Pará e Urubici, a SC-370 passa por um corte gigante na rocha. Curvas fechadas e paisagem de cair o queixo."
+    },
+    {
+      "foto": "Estrada da Graciosa",
+      "titulo": "3. Graciosa (PR)",
+      "texto": "A PR-410 desce de Quatro Barras rumo a Morretes por dentro da Mata Atlântica, em trecho de paralelepípedo. Pra ir devagar e curtir."
+    },
+    {
+      "foto": "Serra Dona Francisca",
+      "titulo": "4. Dona Francisca (SC)",
+      "texto": "A SC-418 sobe de Joinville rumo ao planalto norte catarinense entre mata fechada, cachoeira na beira da pista e muita curva."
+    },
+    {
+      "foto": "Rota do Sol RS-486",
+      "titulo": "5. Rota do Sol (RS)",
+      "texto": "A RS-486 desce dos Campos de Cima da Serra até o litoral gaúcho. Sai no frio da araucária e chega no calor do mar.",
+      "moto": true
+    }
+  ],
+  "ficha": {
+    "titulo": "Resumo das 5",
+    "itens": [
+      [
+        "Rio do Rastro",
+        "SC-390 · Lauro Müller ↔ Bom Jardim da Serra"
+      ],
+      [
+        "Corvo Branco",
+        "SC-370 · Grão-Pará ↔ Urubici"
+      ],
+      [
+        "Graciosa",
+        "PR-410 · Quatro Barras ↔ Morretes"
+      ],
+      [
+        "Dona Francisca",
+        "SC-418 · Joinville ↔ planalto norte"
+      ],
+      [
+        "Rota do Sol",
+        "RS-486 · Tainhas ↔ Terra de Areia"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "Onde ficam",
+    "rota": false,
+    "resumo": "Dá pra emendar em uma viagem só",
+    "pontos": [
+      {
+        "nome": "Rio do Rastro",
+        "busca": "Serra do Rio do Rastro",
+        "lat": -28.388,
+        "lon": -49.548
+      },
+      {
+        "nome": "Corvo Branco",
+        "busca": "Serra do Corvo Branco, Urubici",
+        "lat": -28.056,
+        "lon": -49.373
+      },
+      {
+        "nome": "Graciosa",
+        "busca": "Estrada da Graciosa, Paraná",
+        "lat": -25.37,
+        "lon": -48.95
+      },
+      {
+        "nome": "Dona Francisca",
+        "busca": "Serra Dona Francisca, Joinville",
+        "lat": -26.19,
+        "lon": -49.05
+      },
+      {
+        "nome": "Rota do Sol",
+        "busca": "Rota do Sol RS-486",
+        "lat": -29.45,
+        "lon": -50.2
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Quantas tu já fez?",
+    "texto": "Comenta o número e manda pro parceiro que ainda não fez nenhuma."
+  },
+  "legenda": "Cinco serras, um monte de curva e nenhuma desculpa. 🏍️\n\nSe tu curte serra, o Sul do Brasil tem algumas das estradas mais bonitas do país pra fazer de moto. Juntamos cinco clássicas, do Paraná ao Rio Grande do Sul, que dá até pra emendar numa viagem só.\n\n1️⃣ Serra do Rio do Rastro (SC)\n2️⃣ Serra do Corvo Branco (SC)\n3️⃣ Estrada da Graciosa (PR)\n4️⃣ Serra Dona Francisca (SC)\n5️⃣ Rota do Sol (RS)\n\nQuantas dessas tu já subiu? Comenta o número 👇\n\nSalva pra montar o roteiro.",
+  "hashtags": "#serrasdosul #santacatarina #estradasdobrasil #viagemdemoto #alforjeaberto"
+}

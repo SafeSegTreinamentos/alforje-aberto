@@ -1,0 +1,69 @@
+{
+  "id": "042-dica-kit-ferramentas",
+  "titulo": "Kit de estrada",
+  "local": "Dica de viagem",
+  "tipo": "dica",
+  "gancho": "O que vai no alforje pra não depender de guincho",
+  "slides": [
+    {
+      "foto": "motorcycle tool kit",
+      "titulo": "Kit de estrada",
+      "texto": "Pneu furado longe da cidade, parafuso solto, fusível queimado. Um kit pequeno resolve a maioria dos perrengues e cabe em qualquer alforje."
+    },
+    {
+      "foto": "tubeless tire repair kit",
+      "titulo": "1. Reparo de pneu",
+      "texto": "Kit de macarrão pra pneu sem câmara e um mini compressor (ou cilindros de CO2). É o item que mais salva viagem."
+    },
+    {
+      "foto": "motorcycle wrench tools",
+      "titulo": "2. Ferramenta da moto",
+      "texto": "As chaves que vêm com a moto, mais as medidas que ela usa de verdade. Testa em casa antes: na estrada não é hora de descobrir que falta uma."
+    },
+    {
+      "foto": "cable ties duct tape",
+      "titulo": "3. Abraçadeira e fita",
+      "texto": "Abraçadeira de nylon e fita silver tape seguram quase tudo até a próxima oficina: carenagem solta, alforje rasgado, cabo pendurado."
+    },
+    {
+      "foto": "motorcycle chain lube",
+      "titulo": "4. Corrente e luz",
+      "texto": "Lubrificante de corrente pra viagem longa, fusíveis reserva e uma lanterna pequena. Perrengue sempre acontece quando escurece."
+    }
+  ],
+  "ficha": {
+    "titulo": "Checklist do kit",
+    "itens": [
+      [
+        "Pneu",
+        "Kit de reparo + compressor ou CO2"
+      ],
+      [
+        "Ferramentas",
+        "Chaves da moto e as medidas que ela usa"
+      ],
+      [
+        "Gambiarra",
+        "Abraçadeiras de nylon e fita silver tape"
+      ],
+      [
+        "Elétrica",
+        "Fusíveis reserva e lâmpada, se não for LED"
+      ],
+      [
+        "Corrente",
+        "Lubrificante em spray pra viagem longa"
+      ],
+      [
+        "Extra",
+        "Lanterna, luva de trabalho e um pano"
+      ]
+    ]
+  },
+  "fechamento": {
+    "titulo": "Perrengue resolvido",
+    "texto": "Manda pro parceiro que sempre viaja sem nada no alforje."
+  },
+  "legenda": "Pneu fura sempre longe do borracheiro. 🔧\n\nUm kit pequeno de ferramentas resolve a maioria dos problemas da estrada e cabe em qualquer alforje. Montamos a lista do que vale levar numa viagem de moto.\n\n🛞 Reparo de pneu e compressor\n🔩 Ferramentas que a tua moto usa de verdade\n🩹 Abraçadeira e silver tape pra gambiarra honesta\n\nQual foi o maior perrengue que tu resolveu na beira da estrada? 👇\n\nSalva pra conferir antes da próxima viagem.",
+  "hashtags": "#kitdeferramentas #dicasdemoto #viagemdemoto #mototurismo #alforjeaberto"
+}

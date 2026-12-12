@@ -31,9 +31,40 @@
     }
   ],
   "fechamento": {
-    "titulo": "5. Ninguém fica",
-    "texto": "Parou um, para todo mundo. A viagem é do grupo inteiro, do primeiro ao último."
+    "titulo": "Ninguém fica",
+    "texto": "Manda no grupo do bonde antes da próxima viagem."
   },
   "legenda": "Estrada boa fica melhor quando tem parceiro do lado. 🏍️🏍️\n\nRodar em grupo é risada no posto e história pra contar depois. Só que, pra dar certo, todo mundo precisa estar na mesma página antes da primeira curva.\n\n🗺️ Rota, paradas e abastecimento combinados antes de sair\n↔️ Fila em zigue-zague e distância segura entre as motos\n🤝 Ritmo do mais lento e ponto de encontro definido\n\nQuantas motos tinha o maior bonde em que tu já viajou? 👇",
-  "hashtags": "#dicasdeviagem #rodaremgrupo #motoclube #viagemdemoto #mototurismo #motociclismo #segurancanamoto #motoviagem #alforjeaberto"
+  "hashtags": "#viagememgrupo #motoclube #viagemdemoto #mototurismo #alforjeaberto",
+  "tipo": "dica",
+  "gancho": "5 combinados que salvam qualquer viagem em grupo",
+  "ficha": {
+    "titulo": "Combinado do bonde",
+    "itens": [
+      [
+        "Antes de sair",
+        "Rota, paradas, abastecimento e celular de todo mundo"
+      ],
+      [
+        "Na frente",
+        "Quem conhece o caminho e segura o ritmo"
+      ],
+      [
+        "No fim",
+        "O mais experiente, de olho em quem ficou pra trás"
+      ],
+      [
+        "Formação",
+        "Zigue-zague em reta; fila única em curva e serra"
+      ],
+      [
+        "Distância",
+        "Uns 2 segundos da moto da frente, na tua faixa"
+      ],
+      [
+        "Se perder",
+        "Ponto de encontro combinado a cada trecho"
+      ]
+    ]
+  }
 }

@@ -1,0 +1,88 @@
+{
+  "id": "036-rota-do-sol",
+  "titulo": "Rota do Sol",
+  "local": "Rio Grande do Sul, Brasil",
+  "tipo": "destino",
+  "gancho": "Dos campos de cima da serra ao mar em uma descida só",
+  "slides": [
+    {
+      "foto": "Rota do Sol RS-486",
+      "titulo": "Rota do Sol",
+      "texto": "A RS-486 liga os Campos de Cima da Serra ao litoral norte gaúcho. Lá em cima é campo e araucária; lá embaixo, o mar.",
+      "moto": true
+    },
+    {
+      "foto": "Campos de Cima da Serra",
+      "titulo": "Começa no frio",
+      "texto": "A largada é perto de Tainhas, em São Francisco de Paula. Campo aberto, gado na beira da cerca e vento gelado entrando pela gola."
+    },
+    {
+      "foto": "Serra Geral Rio Grande do Sul",
+      "titulo": "A descida",
+      "texto": "Aí a serra despenca. Curvas largas, pontes sobre os vales e a Mata Atlântica fechando dos dois lados, com cascata escorrendo do paredão.",
+      "moto": true
+    },
+    {
+      "foto": "Itati Rio Grande do Sul",
+      "titulo": "Pé da serra",
+      "texto": "Lá embaixo, Itati recebe a gente com calor, bananal e cachoeira. Boa hora pra tirar a segunda pele e tomar um caldo de cana."
+    },
+    {
+      "foto": "Terra de Areia",
+      "titulo": "Cheiro de mar",
+      "texto": "Mais uns quilômetros e a Rota do Sol encontra a BR-101 em Terra de Areia. Dali, Torres e Capão da Canoa ficam logo ali."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha da estrada",
+    "itens": [
+      [
+        "Estrada",
+        "RS-486, a Rota do Sol"
+      ],
+      [
+        "Liga",
+        "Tainhas (São Francisco de Paula) à BR-101, em Terra de Areia"
+      ],
+      [
+        "Pavimento",
+        "Asfalto inteiro, com curvas largas na descida"
+      ],
+      [
+        "Melhor época",
+        "Primavera e verão; no inverno, frio forte lá em cima"
+      ],
+      [
+        "Nível",
+        "Fácil a intermediário"
+      ],
+      [
+        "Atenção",
+        "Neblina no alto da serra e pista úmida na mata"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Tainhas",
+        "busca": "Tainhas, São Francisco de Paula, RS, Brasil"
+      },
+      {
+        "nome": "Itati",
+        "busca": "Itati, RS, Brasil"
+      },
+      {
+        "nome": "Terra de Areia",
+        "busca": "Terra de Areia, RS, Brasil"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Desce pro mar",
+    "texto": "Manda pro parceiro que topa trocar a lareira pela praia no mesmo dia."
+  },
+  "legenda": "Sai de casaco e chega de camiseta. ☀️\n\nA Rota do Sol (RS-486) é a estrada que desce dos Campos de Cima da Serra até o litoral norte do Rio Grande do Sul: campo com araucária lá em cima, Mata Atlântica e cascata na descida, e o mar esperando no fim.\n\n📍 RS-486, de Tainhas (São Francisco de Paula) até Terra de Areia\n🧥 Leva segunda pele: a diferença de temperatura entre o alto e o pé da serra é grande\n⚠️ Neblina no alto da serra: farol aceso e velocidade baixa\n\nTu descia pro mar ou subia pra serra? 👇\n\nSalva pra ter a ficha na hora do rolê.",
+  "hashtags": "#rotadosol #serragaucha #riograndedosul #viagemdemoto #alforjeaberto"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "041-atlantic-ocean-road",
+  "titulo": "Atlantic Ocean Road",
+  "local": "Noruega",
+  "tipo": "destino",
+  "gancho": "8 km de estrada pulando de ilha em ilha sobre o mar",
+  "slides": [
+    {
+      "foto": "Atlantic Ocean Road",
+      "titulo": "Estrada sobre o mar",
+      "texto": "Na costa oeste da Noruega, a Atlanterhavsveien liga ilhotas por pontes, bem rente ao oceano. Parece que a moto vai sair voando.",
+      "moto": true
+    },
+    {
+      "foto": "Storseisundet Bridge",
+      "titulo": "A ponte que some",
+      "texto": "A Storseisundet é a estrela: de um certo ângulo, parece que a ponte termina no ar. De moto, a subida dá aquele frio na barriga."
+    },
+    {
+      "foto": "Atlanterhavsveien",
+      "titulo": "Ilha em ilha",
+      "texto": "São oito pontes em uns 8 km, pulando entre pedras e ilhotas. Dá pra parar nos recuos e caminhar pelas passarelas de pesca."
+    },
+    {
+      "foto": "Atlantic Road storm",
+      "titulo": "Dia de tempestade",
+      "texto": "No outono, as ondas batem na pista e respingam no asfalto. Lindo de ver do acostamento, mas é dia de deixar a moto parada."
+    },
+    {
+      "foto": "Kristiansund",
+      "titulo": "Rumo a Kristiansund",
+      "texto": "No fim da estrada, um túnel submarino leva a Kristiansund, cidade de pescadores espalhada em ilhas. Peixe fresco no porto pra fechar o dia."
+    }
+  ],
+  "ficha": {
+    "titulo": "Ficha da estrada",
+    "itens": [
+      [
+        "Estrada",
+        "Atlanterhavsveien (Fv64), na costa oeste"
+      ],
+      [
+        "Extensão",
+        "Uns 8 km, com 8 pontes"
+      ],
+      [
+        "Melhor época",
+        "Junho a agosto, com dias longos"
+      ],
+      [
+        "Atenção",
+        "Vento forte e onda na pista em dia de tempestade"
+      ],
+      [
+        "Base",
+        "Molde ou Kristiansund"
+      ],
+      [
+        "Emenda boa",
+        "Trollstigen, a umas 2 horas ao sul"
+      ]
+    ]
+  },
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Molde",
+        "busca": "Molde, Norway"
+      },
+      {
+        "nome": "Vevang",
+        "busca": "Vevang, Hustadvika, Norway"
+      },
+      {
+        "nome": "Kårvåg",
+        "busca": "Kårvåg, Averøy, Norway"
+      },
+      {
+        "nome": "Kristiansund",
+        "busca": "Kristiansund, Norway"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Pula a ilha",
+    "texto": "Manda pro parceiro que encararia esse vento contigo."
+  },
+  "legenda": "Tem estrada que parece flutuar. 🌊🇳🇴\n\nA Atlantic Ocean Road (Atlanterhavsveien) liga ilhotas da costa oeste da Noruega por oito pontes, em uns 8 km rente ao mar, entre Molde e Kristiansund. A Storseisundet, a ponte mais famosa, parece terminar no ar.\n\n📍 Fv64, entre Molde e Kristiansund\n☀️ Junho a agosto: dias longos e tempo mais firme\n⚠️ Em dia de tempestade, onda e vento forte na pista\n\nTu ia com sol ou ia pra ver a tempestade? 👇\n\nSalva pro roteiro da Noruega.",
+  "hashtags": "#atlanticoceanroad #noruega #estradasdomundo #viagemdemoto #alforjeaberto"
+}

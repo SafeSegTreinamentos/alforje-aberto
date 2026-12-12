@@ -2,7 +2,8 @@ name: Publicar post do dia
 
 on:
   schedule:
-    # 11h07 em Brasília; os horários seguintes são reserva caso o GitHub atrase/pule
+    # 11h07 em Brasília; os seguintes são reserva caso o GitHub atrase/pule.
+    # O script só publica entre 10h e 21h (Brasília), então atraso não vira post de madrugada.
     - cron: "7 14 * * *"
     - cron: "37 15 * * *"
     - cron: "17 17 * * *"
@@ -10,34 +11,86 @@ on:
   workflow_dispatch:
     inputs:
       teste:
-        description: "Só montar as imagens, sem publicar"
+        description: "Só montar as imagens e o vídeo, sem publicar"
+        type: boolean
+        default: false
+      modo:
+        description: "O que fazer"
+        type: choice
+        default: carrossel
+        options: [carrossel, reel, metricas]
+      forcar:
+        description: "Ignorar trava de 1 por dia e janela de horário"
         type: boolean
         default: false
 
 permissions:
   contents: write
 
-concurrency:
-  group: publicar
-  cancel-in-progress: false
-
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    concurrency:
+      group: publicar
+      cancel-in-progress: false
+    outputs:
+      publicou: ${{ steps.pub.outputs.publicou }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install pillow requests
+      - name: ffmpeg
+        run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Configurar git
         run: |
           git config user.name "alforje-aberto-bot"
           git config user.email "alforje-aberto-bot@users.noreply.github.com"
       - name: Montar e publicar
+        id: pub
         env:
           IG_USER_TOKEN: ${{ secrets.IG_USER_TOKEN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           DRY_RUN: ${{ inputs.teste && '1' || '0' }}
+          FORCAR: ${{ inputs.forcar && '1' || '0' }}
+          MODO: ${{ inputs.modo || 'carrossel' }}
+        run: python scripts/publish.py
+      - name: Guardar prévia (teste)
+        if: ${{ inputs.teste }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: previa
+          path: |
+            media/*/reel.mp4
+            media/*/story.jpg
+          retention-days: 7
+
+  # O Reel sai umas 5h30 depois do carrossel (fim de tarde), pra ter dois momentos no dia.
+  reel:
+    needs: publicar
+    if: ${{ needs.publicar.outputs.publicou == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Esperar o fim da tarde
+        run: sleep 19800
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests
+      - name: ffmpeg
+        run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Configurar git
+        run: |
+          git config user.name "alforje-aberto-bot"
+          git config user.email "alforje-aberto-bot@users.noreply.github.com"
+      - name: Publicar Reel
+        env:
+          IG_USER_TOKEN: ${{ secrets.IG_USER_TOKEN }}
+          MODO: reel
         run: python scripts/publish.py
