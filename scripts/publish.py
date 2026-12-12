@@ -592,9 +592,9 @@ def _merc(lat, lon, z, ts):
     return x, y
 
 
+# Tiles do OpenStreetMap (256 px) ampliados 2x: rótulos maiores, legíveis no celular.
 TILES = [
-    ("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}@2x.png", 512, "© OpenStreetMap · © CARTO"),
-    ("https://tile.openstreetmap.org/{z}/{x}/{y}.png", 256, "© OpenStreetMap"),
+    ("https://tile.openstreetmap.org/{z}/{x}/{y}.png", 512, "© colaboradores do OpenStreetMap"),
 ]
 
 
@@ -623,7 +623,7 @@ def montar_base(caixa_geo, largura, altura):
                     r.raise_for_status()
                     t = Image.open(BytesIO(r.content)).convert("RGB")
                     if t.width != ts:
-                        t = t.resize((ts, ts))
+                        t = t.resize((ts, ts), Image.LANCZOS)
                     base.paste(t, (int(tx * ts - ox), int(ty * ts - oy)))
         except Exception as e:
             print("Tiles falharam em", url.split("/")[2], e)
@@ -794,7 +794,7 @@ def story_aviso(foto, post, tema):
                 d.text((64, y), l, font=fg, fill=BRANCO)
                 y += 58
         fa = fonte("forte", 38)
-        pilula(d, (60, min(y + 40, 1640)), "VEM VER NO NOSSO PERFIL", fa, BRANCO, tema["noite"], pad=(28, 14))
+        pilula(d, (60, y + 34), "VEM VER NO NOSSO PERFIL", fa, BRANCO, tema["noite"], pad=(28, 14))
         return img.convert("RGB")
     finally:
         usar_formato(1080, 1350)
@@ -1174,7 +1174,7 @@ def modo_carrossel(dry):
     if creditos:
         legenda += "\n\n📸 Fotos: " + "; ".join(creditos)
     if mapa_ok:
-        legenda += "\n🗺️ Mapa: © OpenStreetMap, © CARTO"
+        legenda += "\n🗺️ Mapa: © colaboradores do OpenStreetMap"
     legenda += "\n\n🤖 Post criado por IA\n\n" + limitar_hashtags(post["hashtags"])
     (pasta / "legenda.txt").write_text(legenda, encoding="utf-8")
     (pasta / "alt.json").write_text(json.dumps(alts, ensure_ascii=False, indent=1), encoding="utf-8")
