@@ -1,12 +1,28 @@
 {
- "atualizado": "2026-12-19 20:21 UTC",
+ "atualizado": "2026-12-20 18:19 UTC",
  "perfil": {
   "id": "17841427787106133",
-  "followers_count": 29,
-  "media_count": 43,
+  "followers_count": 27,
+  "media_count": 44,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18111360215363762",
+   "post": "039-lista-serras-do-sul",
+   "formato": "carrossel",
+   "tipo": "lista",
+   "data": "2026-12-20T18:18",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/p/DhLh6VxjOAL/",
+   "inicio_legenda": "Cinco serras, um monte de curva e nenhuma desculpa. 🏍️"
+  },
   {
    "media_id": "18397108828225171",
    "post": "038-los-caracoles",
