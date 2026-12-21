@@ -1,12 +1,44 @@
 {
- "atualizado": "2026-12-20 18:19 UTC",
+ "atualizado": "2026-12-21 14:11 UTC",
  "perfil": {
   "id": "17841427787106133",
   "followers_count": 27,
-  "media_count": 44,
+  "media_count": 46,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18446947777178379",
+   "post": "040-rota-romantica",
+   "formato": "carrossel",
+   "tipo": "roteiro",
+   "data": "2026-12-21T14:11",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/p/DhNqX0vH2pA/",
+   "inicio_legenda": "Roteiro bom é aquele que termina numa mesa de café colonial. ☕🥨"
+  },
+  {
+   "media_id": "18099242726181495",
+   "post": "039-lista-serras-do-sul",
+   "formato": "reel",
+   "tipo": "lista",
+   "data": "2026-12-20T23:50",
+   "curtidas": 7,
+   "comentarios": 1,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/reel/DhMH3SBKXIy/",
+   "inicio_legenda": "Qual dessas tu já subiu? Conta quantas no comentário"
+  },
   {
    "media_id": "18111360215363762",
    "post": "039-lista-serras-do-sul",
