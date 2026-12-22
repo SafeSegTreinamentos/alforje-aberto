@@ -1,19 +1,35 @@
 {
- "atualizado": "2026-12-21 22:02 UTC",
+ "atualizado": "2026-12-22 14:12 UTC",
  "perfil": {
   "id": "17841427787106133",
   "followers_count": 28,
-  "media_count": 47,
+  "media_count": 48,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18123159991814372",
+   "post": "041-atlantic-ocean-road",
+   "formato": "carrossel",
+   "tipo": "destino",
+   "data": "2026-12-22T14:11",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/p/DhQPPUKDFmU/",
+   "inicio_legenda": "Tem estrada que parece flutuar. 🌊🇳🇴"
+  },
   {
    "media_id": "18076502309497955",
    "post": "040-rota-romantica",
    "formato": "reel",
    "tipo": "roteiro",
    "data": "2026-12-21T19:43",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "alcance": null,
    "salvamentos": null,
@@ -45,7 +61,7 @@
    "formato": "reel",
    "tipo": "lista",
    "data": "2026-12-20T23:50",
-   "curtidas": 8,
+   "curtidas": 10,
    "comentarios": 2,
    "alcance": null,
    "salvamentos": null,
