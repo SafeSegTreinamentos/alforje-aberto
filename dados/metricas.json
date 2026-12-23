@@ -1,12 +1,28 @@
 {
- "atualizado": "2026-12-23 14:12 UTC",
+ "atualizado": "2026-12-23 20:53 UTC",
  "perfil": {
   "id": "17841427787106133",
   "followers_count": 28,
-  "media_count": 50,
+  "media_count": 51,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18135963589841824",
+   "post": "042-dica-kit-ferramentas",
+   "formato": "reel",
+   "tipo": "dica",
+   "data": "2026-12-23T19:44",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/reel/DhTaBz6Jtrx/",
+   "inicio_legenda": "O que vai no alforje pra não depender de guincho"
+  },
   {
    "media_id": "18019065935997217",
    "post": "042-dica-kit-ferramentas",
@@ -790,22 +806,6 @@
    "interacoes": null,
    "link": "https://www.instagram.com/p/DfsiSA7Dw1l/",
    "inicio_legenda": "Tem estrada que a gente conhece primeiro por foto. Depois passa anos imaginando "
-  },
-  {
-   "media_id": "17911000290596235",
-   "post": "001-serra-do-rio-do-rastro",
-   "formato": "carrossel",
-   "tipo": "",
-   "data": "2026-11-12T20:54",
-   "curtidas": 0,
-   "comentarios": 0,
-   "alcance": null,
-   "salvamentos": null,
-   "envios": null,
-   "views": null,
-   "interacoes": null,
-   "link": "https://www.instagram.com/p/Dfp9iwjFzN1/",
-   "inicio_legenda": "Serra do Rio do Rastro, SC 🏍️"
   }
  ]
 }
