@@ -1,12 +1,28 @@
 {
- "atualizado": "2026-12-23 20:53 UTC",
+ "atualizado": "2026-12-24 23:51 UTC",
  "perfil": {
   "id": "17841427787106133",
   "followers_count": 28,
-  "media_count": 51,
+  "media_count": 52,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18029525207714677",
+   "post": "043-roteiro-capitolio",
+   "formato": "carrossel",
+   "tipo": "roteiro",
+   "data": "2026-12-24T23:50",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/p/DhWbEJajYnT/",
+   "inicio_legenda": "Minas não tem mar? Tem sim, sô. 🌊⛰️"
+  },
   {
    "media_id": "18135963589841824",
    "post": "042-dica-kit-ferramentas",
@@ -790,22 +806,6 @@
    "interacoes": null,
    "link": "https://www.instagram.com/p/Dfu4xCODwop/",
    "inicio_legenda": "Tem estrada que não é pra correr. A Graciosa é uma delas. 🌿"
-  },
-  {
-   "media_id": "17911990707573260",
-   "post": "002-passo-dello-stelvio",
-   "formato": "carrossel",
-   "tipo": "",
-   "data": "2026-11-13T20:54",
-   "curtidas": 0,
-   "comentarios": 0,
-   "alcance": null,
-   "salvamentos": null,
-   "envios": null,
-   "views": null,
-   "interacoes": null,
-   "link": "https://www.instagram.com/p/DfsiSA7Dw1l/",
-   "inicio_legenda": "Tem estrada que a gente conhece primeiro por foto. Depois passa anos imaginando "
   }
  ]
 }
