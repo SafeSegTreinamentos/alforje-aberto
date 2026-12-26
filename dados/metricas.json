@@ -1,12 +1,28 @@
 {
- "atualizado": "2026-12-26 14:12 UTC",
+ "atualizado": "2026-12-26 20:58 UTC",
  "perfil": {
   "id": "17841427787106133",
   "followers_count": 27,
-  "media_count": 55,
+  "media_count": 56,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18397217029228182",
+   "post": "045-sella-ronda",
+   "formato": "reel",
+   "tipo": "destino",
+   "data": "2026-12-26T19:49",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/reel/DhbI_r7IdjU/",
+   "inicio_legenda": "4 passos de montanha numa volta só nas Dolomitas"
+  },
   {
    "media_id": "18145953520622199",
    "post": "045-sella-ronda",
@@ -790,22 +806,6 @@
    "interacoes": null,
    "link": "https://www.instagram.com/p/Df4sN9fIJ8D/",
    "inicio_legenda": "Uma estrada com nome de lenda, cachoeiras do lado da pista e um fiorde no fim do"
-  },
-  {
-   "media_id": "18059286101604669",
-   "post": "006-serra-do-corvo-branco",
-   "formato": "carrossel",
-   "tipo": "",
-   "data": "2026-11-17T14:12",
-   "curtidas": 0,
-   "comentarios": 0,
-   "alcance": null,
-   "salvamentos": null,
-   "envios": null,
-   "views": null,
-   "interacoes": null,
-   "link": "https://www.instagram.com/p/Df2HdeFDbUc/",
-   "inicio_legenda": "Tem lugar que a gente atravessa e sente pequeno. O Corvo Branco é assim. 🏔️"
   }
  ]
 }
