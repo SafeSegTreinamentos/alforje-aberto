@@ -1,0 +1,55 @@
+{
+  "id": "054-lencois-maranhenses",
+  "titulo": "Lençóis Maranhenses",
+  "local": "Maranhão, Brasil",
+  "tipo": "destino",
+  "gancho": "Deserto de duna com lagoa azul no meio",
+  "slides": [
+    {
+      "foto": "Lençóis Maranhenses",
+      "titulo": "Duna e lagoa",
+      "texto": "Duna branca a perder de vista e, entre elas, lagoa de água azul e morna. Parece miragem, mas fica no Maranhão, a uma tirada de moto de São Luís.",
+      "moto": true
+    },
+    {
+      "foto": "Barreirinhas",
+      "titulo": "Rumo a Barreirinhas",
+      "texto": "De São Luís, a BR-135 e depois a MA-402 levam até Barreirinhas. A paisagem vai ficando mais aberta e o vento já traz cheiro de areia."
+    },
+    {
+      "foto": "Rio Preguiças",
+      "titulo": "Rio Preguiças",
+      "texto": "Em Barreirinhas, a moto descansa na pousada. O passeio de barco pelo Preguiças desce até o mar, com parada pros macaquinhos e pro farol.",
+      "moto": true
+    },
+    {
+      "foto": "Lagoa Azul Lençóis Maranhenses",
+      "titulo": "Pé na areia",
+      "texto": "Dentro do parque só entra 4x4 credenciado, e depois é a pé pelas dunas. As lagoas costumam estar cheias entre junho e setembro."
+    },
+    {
+      "foto": "Atins Maranhão",
+      "titulo": "Sol se pondo",
+      "texto": "No fim do dia, sobe numa duna, senta e espera. O céu pega fogo, a areia esfria, e a estrada até aqui fica pequena perto do que tu vê."
+    }
+  ],
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "São Luís",
+        "busca": "São Luís, MA, Brasil"
+      },
+      {
+        "nome": "Barreirinhas",
+        "busca": "Barreirinhas, MA, Brasil"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Areia na bota",
+    "texto": "Manda pro parceiro que topa subir até o Maranhão de moto."
+  },
+  "legenda": "Já imaginou estacionar a moto e caminhar até um deserto cheio de lagoas? 🏜️💙\n\nSaindo de São Luís, a estrada leva até Barreirinhas, a porta de entrada dos Lençóis Maranhenses. Dali em diante quem manda é o 4x4, o barco e a sola do pé, com duna branca e água azul até o horizonte.\n\n🛣️ São Luís → Barreirinhas pela BR-135 e MA-402\n💧 Lagoas mais cheias em geral de junho a setembro\n🚙 Moto fica na pousada: no parque só entra 4x4 credenciado\n\nTu encararia a estrada até o Maranhão pra ver isso de perto? 👇",
+  "hashtags": "#lencoismaranhenses #maranhao #barreirinhas #viagemdemoto #alforjeaberto"
+}

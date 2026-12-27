@@ -1,0 +1,41 @@
+{
+  "id": "053-dica-cansaco-na-estrada",
+  "titulo": "Cansaço na estrada",
+  "local": "Dica de viagem",
+  "tipo": "dica",
+  "gancho": "O perigo que chega devagar, sem avisar",
+  "slides": [
+    {
+      "foto": "motorcycle rest stop road",
+      "titulo": "A pausa salva",
+      "texto": "Na moto, o corpo trabalha o tempo todo: vento, vibração, atenção. O cansaço chega de mansinho, e quando tu percebe, o reflexo já ficou lento.",
+      "moto": true
+    },
+    {
+      "foto": "motorcyclist coffee break",
+      "titulo": "Para antes",
+      "texto": "Combina paradas a cada duas horas, mais ou menos, mesmo sem sentir cansaço. Desce, tira o capacete, estica as costas e respira."
+    },
+    {
+      "foto": "water bottle motorcycle",
+      "titulo": "Bebe água",
+      "texto": "Vento no corpo desidrata sem tu notar, no calor e no frio. Água em toda parada. A sede chega depois que a atenção já caiu."
+    },
+    {
+      "foto": "motorcycle road sunset",
+      "titulo": "Lê os sinais",
+      "texto": "Bocejo, olho pesado, perder a placa que acabou de passar. Se apareceu, é hora de parar no próximo posto. Insistir é aposta ruim."
+    },
+    {
+      "foto": "motorcycle parked night hotel",
+      "titulo": "Chega com luz",
+      "texto": "Planeja o dia pra chegar antes de escurecer. Estrada de noite cansa o dobro, e o hotel com a moto na garagem é o melhor prêmio do dia."
+    }
+  ],
+  "fechamento": {
+    "titulo": "Chegar inteiro",
+    "texto": "Manda pro parceiro que diz que não precisa parar."
+  },
+  "legenda": "A curva mais perigosa da viagem às vezes é a do fim da tarde, quando o corpo já pediu arrego. 😮‍💨🏍️\n\nNa moto não tem piloto automático nem banco que reclina: vento, vibração e atenção o tempo todo. O cansaço vem devagar, e o jeito de ganhar dele é parar antes de precisar.\n\n⏱️ Parada a cada duas horas, mais ou menos\n💧 Água em toda parada, no calor e no frio\n🌅 Planeja o dia pra chegar com luz\n\nQual é a tua parada sagrada na estrada: café, pastel ou caldo de cana? 👇",
+  "hashtags": "#dicasdemoto #segurancanamoto #viagemdemoto #motociclismo #alforjeaberto"
+}

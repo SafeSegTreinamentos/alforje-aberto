@@ -1,0 +1,55 @@
+{
+  "id": "052-estrada-n222-douro",
+  "titulo": "N222 no Douro",
+  "local": "Portugal",
+  "tipo": "destino",
+  "gancho": "Curva, rio e vinhedo até onde a vista alcança",
+  "slides": [
+    {
+      "foto": "Douro Valley",
+      "titulo": "Encosta de vinho",
+      "texto": "No norte de Portugal, a N222 segue o rio Douro entre encostas cobertas de vinhedo em degraus. Uma das estradas mais bonitas da Europa.",
+      "moto": true
+    },
+    {
+      "foto": "Peso da Régua",
+      "titulo": "Partida na Régua",
+      "texto": "O trecho mais famoso começa em Peso da Régua. Café forte, pastel de nata, e a estrada já sai colada no rio, curva atrás de curva."
+    },
+    {
+      "foto": "Douro River vineyards",
+      "titulo": "Dança na margem",
+      "texto": "Uns 27 km de curvas sem descanso, com o rio de um lado e o vinhedo do outro. Ninguém tem pressa aqui: o bom é ir devagar e olhar.",
+      "moto": true
+    },
+    {
+      "foto": "Pinhão railway station",
+      "titulo": "Azulejo no Pinhão",
+      "texto": "Em Pinhão, a estação de trem é forrada de azulejos que contam a história da vindima. Parada certa pra esticar as pernas na beira do rio."
+    },
+    {
+      "foto": "Alto Douro Wine Region",
+      "titulo": "Douro dourado",
+      "texto": "Em setembro e outubro é época de vindima e as parreiras ficam douradas. O vinho do Porto nasce aqui. Prova, mas só depois de estacionar."
+    }
+  ],
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Peso da Régua",
+        "busca": "Peso da Régua, Portugal"
+      },
+      {
+        "nome": "Pinhão",
+        "busca": "Pinhão, Alijó, Portugal"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Vai devagar",
+    "texto": "Manda pro parceiro que sonha rodar Portugal de moto."
+  },
+  "legenda": "Tem estrada que parece feita pra moto. A N222 é uma delas. 🍇🏍️\n\nEntre Peso da Régua e Pinhão, ela acompanha o rio Douro curva por curva, com vinhedo em degrau subindo as encostas dos dois lados. É curta, e mesmo assim dá vontade de fazer ida e volta duas vezes.\n\n🛣️ Trecho clássico: Peso da Régua → Pinhão, uns 27 km\n🍂 Setembro e outubro: vindima e paisagem dourada\n🍷 Vinho do Porto só depois de guardar o capacete\n\nSe fosse rodar Portugal, tu começaria pelo Douro ou pelo litoral? 👇",
+  "hashtags": "#n222 #douro #portugal #estradasdomundo #alforjeaberto"
+}

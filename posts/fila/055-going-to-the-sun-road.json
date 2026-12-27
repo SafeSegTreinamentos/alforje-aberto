@@ -1,0 +1,59 @@
+{
+  "id": "055-going-to-the-sun-road",
+  "titulo": "Going-to-the-Sun Road",
+  "local": "Montana, Estados Unidos",
+  "tipo": "destino",
+  "gancho": "Uma estrada que sobe até cruzar o topo do continente",
+  "slides": [
+    {
+      "foto": "Going-to-the-Sun Road",
+      "titulo": "Rumo ao sol",
+      "texto": "No Parque Nacional Glacier, em Montana, uma estrada estreita corta as Montanhas Rochosas de lado a lado. O nome já diz pra onde ela leva.",
+      "moto": true
+    },
+    {
+      "foto": "Lake McDonald",
+      "titulo": "Lago McDonald",
+      "texto": "Pelo lado oeste, a viagem começa beirando um lago de água tão clara que dá pra ver as pedras coloridas do fundo. Ar gelado e cheiro de pinheiro."
+    },
+    {
+      "foto": "Going-to-the-Sun Road Garden Wall",
+      "titulo": "Na parede",
+      "texto": "Depois a estrada se agarra no paredão, com mureta de pedra e abismo do lado. Cachoeira escorrendo na pista e o vale inteiro lá embaixo.",
+      "moto": true
+    },
+    {
+      "foto": "Logan Pass",
+      "titulo": "Topo do continente",
+      "texto": "Em Logan Pass a estrada cruza a Divisória Continental. Desliga a moto, tira o capacete e respira fundo: tem neve por perto até no verão."
+    },
+    {
+      "foto": "St. Mary Lake Glacier National Park",
+      "titulo": "Descendo pro leste",
+      "texto": "Na descida, o lago St. Mary aparece com a Wild Goose Island no meio. A estrada abre só no verão; confere no site do parque antes de ir."
+    }
+  ],
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "West Glacier",
+        "busca": "West Glacier, Montana"
+      },
+      {
+        "nome": "Logan Pass",
+        "busca": "Logan Pass, Montana"
+      },
+      {
+        "nome": "St. Mary",
+        "busca": "St. Mary, Montana"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Até o céu",
+    "texto": "Manda pro parceiro que quer rodar as Rochosas um dia."
+  },
+  "legenda": "Tem estrada que não leva só a um lugar, leva pra cima de tudo. 🏔️🏍️\n\nA Going-to-the-Sun Road cruza o Parque Nacional Glacier, em Montana, de um lago gelado a outro, agarrada no paredão das Rochosas até passar pela Divisória Continental em Logan Pass. Cachoeira na pista, neve no topo e vale lá embaixo.\n\n🗓️ Abre por completo só no verão, mais ou menos de julho a outubro\n🎟️ Na alta temporada o parque pode pedir reserva: confere antes\n🧥 Mesmo no verão, lá em cima faz frio\n\nPra rodar as Rochosas, tu iria de custom ou de big trail? 👇",
+  "hashtags": "#goingtothesunroad #glaciernationalpark #montana #estradasdomundo #alforjeaberto"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "051-pedra-azul",
+  "titulo": "Pedra Azul",
+  "local": "Espírito Santo, Brasil",
+  "tipo": "destino",
+  "gancho": "A serra capixaba que pouca gente põe no mapa",
+  "slides": [
+    {
+      "foto": "Pedra Azul",
+      "titulo": "Montanha capixaba",
+      "texto": "Pouco depois de sair de Vitória pela BR-262, o litoral fica pra trás. A estrada sobe, o ar esfria e uma pedra gigante aparece na curva.",
+      "moto": true
+    },
+    {
+      "foto": "Domingos Martins",
+      "titulo": "Subindo a 262",
+      "texto": "Curva atrás de curva entre mata e plantação, com o motor puxando a serra. Em Domingos Martins vale a primeira parada: casario de imigrante e café quente."
+    },
+    {
+      "foto": "Pedra Azul Espírito Santo",
+      "titulo": "O lagarto na pedra",
+      "texto": "Olha com calma pra rocha: tem uma mancha com jeito de lagarto subindo. Daí o nome Rota do Lagarto, o caminho que contorna a Pedra Azul.",
+      "moto": true
+    },
+    {
+      "foto": "Venda Nova do Imigrante",
+      "titulo": "Mesa de roça",
+      "texto": "Em Venda Nova do Imigrante o agroturismo manda: socol, queijo, geleia e café colhido ali do lado. Alforje sempre volta mais pesado."
+    },
+    {
+      "foto": "Parque Estadual da Pedra Azul",
+      "titulo": "Fim de tarde",
+      "texto": "Quando o sol baixa, a pedra muda de cor e o frio chega rápido. Hora de tirar o capacete, puxar a jaqueta e só ficar olhando."
+    }
+  ],
+  "mapa": {
+    "titulo": "O caminho",
+    "pontos": [
+      {
+        "nome": "Vitória",
+        "busca": "Vitória, ES, Brasil"
+      },
+      {
+        "nome": "Domingos Martins",
+        "busca": "Domingos Martins, ES, Brasil"
+      },
+      {
+        "nome": "Pedra Azul",
+        "busca": "Pedra Azul, Domingos Martins, ES, Brasil"
+      },
+      {
+        "nome": "Venda Nova",
+        "busca": "Venda Nova do Imigrante, ES, Brasil"
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Sobe a serra",
+    "texto": "Manda pro parceiro que acha que o Espírito Santo é só praia."
+  },
+  "legenda": "Tem montanha com frio de verdade pertinho do mar capixaba. ⛰️🏍️\n\nA BR-262 sai de Vitória e vai subindo entre mata e plantação até a Pedra Azul aparecer na curva, com o desenho de um lagarto na rocha. No caminho, cidade de imigrante, café de roça e mesa farta.\n\n📍 Domingos Martins e Venda Nova do Imigrante, na BR-262\n🧥 Leva agasalho: no inverno a serra esfria bastante à noite\n🌫️ Cedo pode ter neblina, então vai com calma nas curvas\n\nTu já subiu a serra capixaba ou ainda tá na lista? 👇",
+  "hashtags": "#pedraazul #espiritosanto #serracapixaba #viagemdemoto #alforjeaberto"
+}
