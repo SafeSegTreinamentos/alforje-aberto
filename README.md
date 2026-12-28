@@ -10,7 +10,7 @@ Perfil de Instagram **@alforjeaberto**: destinos pra conhecer de moto, no Brasil
    - monta o carrossel 1080×1350, com até 10 slides: capa com gancho, fotos, **ficha técnica**, **mapa da rota** e fechamento;
    - publica no feed com texto alternativo em cada imagem e no máximo 5 hashtags;
    - solta um **Story** 9:16 avisando do post novo;
-   - prepara os quadros do **Reel**, que sai sozinho umas 5h30 depois (fim de tarde), tentando primeiro como "Reel de teste" (mostrado antes pra quem não segue).
+   - prepara os quadros do **Reel**, que sai sozinho no fim da tarde (horários próprios: 16h07, com reservas às 17h37 e 19h07), tentando primeiro como "Reel de teste" (mostrado antes pra quem não segue).
 3. O post publicado vai pra `posts/publicados/` e as métricas vão pra `dados/METRICAS.md`.
 
 **Janela de horário:** o carrossel só sai entre 10h e 21h, e o Reel entre 16h e 23h (Brasília). Os crons do GitHub atrasam muitas horas; sem a janela, o post saía de madrugada.
