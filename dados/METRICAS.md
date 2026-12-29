@@ -1,6 +1,6 @@
 # Métricas @alforjeaberto
 
-Atualizado: 26/12/2026 17:58 (Brasília) · Seguidores: **27** · Posts: 56
+Atualizado: 28/12/2026 21:18 (Brasília) · Seguidores: **27** · Posts: 56
 
 > Alcance/salvamentos/envios indisponíveis: o token precisa da permissão `instagram_manage_insights`.
 
