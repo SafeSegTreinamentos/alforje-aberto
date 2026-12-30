@@ -1,12 +1,28 @@
 {
- "atualizado": "2026-12-29 00:18 UTC",
+ "atualizado": "2026-12-30 00:23 UTC",
  "perfil": {
   "id": "17841427787106133",
-  "followers_count": 27,
-  "media_count": 56,
+  "followers_count": 26,
+  "media_count": 57,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18087281150439695",
+   "post": "043-roteiro-capitolio",
+   "formato": "reel",
+   "tipo": "roteiro",
+   "data": "2026-12-30T00:22",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/reel/DhjWnzmRWyV/",
+   "inicio_legenda": "O \"mar de Minas\" fica a umas 4 horas de BH"
+  },
   {
    "media_id": "18397217029228182",
    "post": "045-sella-ronda",
@@ -790,22 +806,6 @@
    "interacoes": null,
    "link": "https://www.instagram.com/p/Df7Q_yOl4RZ/",
    "inicio_legenda": "Tem viagem que a gente não faz. A gente vive. 🇦🇷"
-  },
-  {
-   "media_id": "18001523103032484",
-   "post": "007-trollstigen",
-   "formato": "carrossel",
-   "tipo": "",
-   "data": "2026-11-18T14:11",
-   "curtidas": 0,
-   "comentarios": 0,
-   "alcance": null,
-   "salvamentos": null,
-   "envios": null,
-   "views": null,
-   "interacoes": null,
-   "link": "https://www.instagram.com/p/Df4sN9fIJ8D/",
-   "inicio_legenda": "Uma estrada com nome de lenda, cachoeiras do lado da pista e um fiorde no fim do"
   }
  ]
 }
