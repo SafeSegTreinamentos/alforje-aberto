@@ -1,12 +1,28 @@
 {
- "atualizado": "2026-12-30 00:23 UTC",
+ "atualizado": "2026-12-31 00:26 UTC",
  "perfil": {
   "id": "17841427787106133",
   "followers_count": 26,
-  "media_count": 57,
+  "media_count": 58,
   "username": "alforjeaberto"
  },
  "midias": [
+  {
+   "media_id": "18134416765962856",
+   "post": "034-dica-rodar-em-grupo",
+   "formato": "reel",
+   "tipo": "dica",
+   "data": "2026-12-31T00:25",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "salvamentos": null,
+   "envios": null,
+   "views": null,
+   "interacoes": null,
+   "link": "https://www.instagram.com/reel/Dhl71OLpw4R/",
+   "inicio_legenda": "5 combinados que salvam qualquer viagem em grupo"
+  },
   {
    "media_id": "18087281150439695",
    "post": "043-roteiro-capitolio",
@@ -790,22 +806,6 @@
    "interacoes": null,
    "link": "https://www.instagram.com/p/Df9124hksZO/",
    "inicio_legenda": "Tem estrada que leva a um lugar. E tem estrada que leva pra dentro da gente. 🌄"
-  },
-  {
-   "media_id": "17958677682279036",
-   "post": "008-ruta-40",
-   "formato": "carrossel",
-   "tipo": "",
-   "data": "2026-11-19T14:11",
-   "curtidas": 0,
-   "comentarios": 0,
-   "alcance": null,
-   "salvamentos": null,
-   "envios": null,
-   "views": null,
-   "interacoes": null,
-   "link": "https://www.instagram.com/p/Df7Q_yOl4RZ/",
-   "inicio_legenda": "Tem viagem que a gente não faz. A gente vive. 🇦🇷"
   }
  ]
 }
